@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TatkalPro v1.0.7 — Automatic IRCTC Tatkal Booking for Windows</title>
+<meta name="description" content="TatkalPro books IRCTC Tatkal and General quota tickets for you: logs in early, searches at the exact opening second, fills passengers and takes you to payment. 5 free runs, ₹699 lifetime.">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YP9VYR8XKK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YP9VYR8XKK');
+  </script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap');
+
+  :root {
+    --bg:       #060B14;
+    --surface:  #0D1525;
+    --card:     #111C30;
+    --border:   #1E3050;
+    --gold:     #F0C93A;
+    --gold2:    #E8A020;
+    --blue:     #1A6ADF;
+    --blue2:    #0D4FAD;
+    --green:    #22C55E;
+    --red:      #EF4444;
+    --text:     #F0F4FF;
+    --muted:    #8196B8;
+    --mono:     'JetBrains Mono', monospace;
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  a { color: #8CC0FF; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top:0; left:0; right:0; z-index:100;
+    background: rgba(6,11,20,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 40px;
+    display: flex; align-items:center; justify-content:space-between; gap: 16px;
+  }
+  .nav-logo { display:flex; align-items:center; gap:10px; font-weight:900; font-size:18px; }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display:flex; gap:24px; }
+  .nav-links a { color: var(--muted); text-decoration:none; font-size:14px; font-weight:600; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta {
+    background: linear-gradient(135deg, var(--gold), var(--gold2));
+    color: #000; font-weight:800; font-size:14px;
+    padding: 8px 20px; border-radius:8px; text-decoration:none;
+    transition: all 0.2s; white-space: nowrap;
+  }
+  .nav-cta:hover { transform:translateY(-2px); box-shadow: 0 0 40px rgba(240,201,58,0.4); }
+
+  /* ── HERO ── */
+  .hero {
+    display: flex; align-items:center; justify-content:center;
+    text-align:center; padding: 140px 20px 60px; position: relative; overflow: hidden;
+  }
+  .hero-bg {
+    position:absolute; inset:0;
+    background: radial-gradient(ellipse 80% 60% at 50% 30%, rgba(26,106,223,0.15) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 40% at 20% 80%, rgba(240,201,58,0.08) 0%, transparent 60%);
+  }
+  .hero-content { position:relative; max-width:900px; }
+  .hero-eyebrow {
+    display:inline-flex; align-items:center; gap:8px;
+    background: rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.35);
+    color:#4ADE80; font-size:12px; font-weight:700; letter-spacing:2px;
+    padding:6px 16px; border-radius:20px; margin-bottom:24px; text-transform:uppercase;
+    text-decoration: none;
+  }
+
+  h1 { font-size: clamp(36px, 6vw, 68px); font-weight:900; line-height:1.05;
+       letter-spacing:-2px; margin-bottom:24px; }
+  h1 .accent { color: var(--gold); }
+  h1 .blue { color: #60A5FA; }
+
+  .hero-sub { font-size: clamp(16px, 2.4vw, 19px); color: var(--muted);
+              max-width: 680px; margin: 0 auto 36px; font-weight:400; }
+
+  .hero-buttons { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), var(--gold2));
+    color: #000; font-weight:800; font-size:16px;
+    padding: 16px 36px; border-radius:12px; text-decoration:none;
+    display:flex; align-items:center; gap:10px;
+    box-shadow: 0 0 40px rgba(240,201,58,0.3);
+    transition: all 0.2s;
+  }
+  .btn-primary:hover { transform:translateY(-2px); box-shadow: 0 0 60px rgba(240,201,58,0.4); }
+
+  .btn-secondary {
+    background: var(--card); border:1px solid var(--border);
+    color: var(--text); font-weight:600; font-size:16px;
+    padding: 16px 36px; border-radius:12px; text-decoration:none;
+    display:flex; align-items:center; gap:10px; transition: all 0.2s;
+  }
+  .btn-secondary:hover { border-color:var(--blue); transform:translateY(-2px); }
+  .hero-note { margin-top:18px; font-size:13px; color: var(--muted); }
+
+  .hero-shot {
+    position: relative; max-width: 1100px; margin: 56px auto 0;
+    border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+    box-shadow: 0 40px 120px rgba(26,106,223,0.25);
+    cursor: zoom-in;
+  }
+  .hero-shot img { display:block; width:100%; height:auto; }
+
+  /* ── SECTION ── */
+  section { padding: 90px 20px; }
+  .container { max-width:1200px; margin:0 auto; }
+  .section-label { font-size:11px; font-weight:700; letter-spacing:3px;
+                   color:var(--blue); text-transform:uppercase; margin-bottom:12px; }
+  .section-title { font-size: clamp(28px, 4vw, 46px); font-weight:800;
+                   letter-spacing:-1px; margin-bottom:16px; }
+  .section-sub { font-size:18px; color:var(--muted); max-width:640px; }
+
+  /* ── WHAT'S NEW ── */
+  .new-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap:24px; margin-top:48px; }
+  .new-card {
+    background: var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden;
+    display:flex; flex-direction:column;
+  }
+  .new-card img { width:100%; height:240px; object-fit:cover; object-position: top left; display:block;
+                  border-bottom:1px solid var(--border); cursor: zoom-in; background:#EFEAE2; }
+  .new-card .body { padding: 22px 24px 26px; }
+  .new-tag { display:inline-block; font-size:11px; font-weight:800; letter-spacing:1.5px; color:#4ADE80;
+             background: rgba(34,197,94,0.12); border-radius:6px; padding:3px 8px; margin-bottom:10px; }
+  .new-card h3 { font-size:19px; font-weight:700; margin-bottom:8px; }
+  .new-card p { font-size:14.5px; color: var(--muted); line-height:1.7; }
+
+  /* ── FEATURES ── */
+  .features-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px; margin-top: 48px;
+  }
+  .feature-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 28px;
+    transition: all 0.3s;
+  }
+  .feature-card:hover {
+    border-color: var(--blue); transform: translateY(-4px);
+    box-shadow: 0 20px 60px rgba(26,106,223,0.15);
+  }
+  .feature-icon {
+    width: 50px; height: 50px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px; margin-bottom: 18px;
+    background: rgba(26,106,223,0.15);
+  }
+  .feature-title { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+  .feature-desc { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+  /* ── HOW TO USE ── */
+  .steps { margin-top:56px; }
+  .step {
+    display:grid; grid-template-columns:72px 1fr; gap:28px;
+    margin-bottom:56px; align-items:start;
+  }
+  .step-num {
+    width:60px; height:60px; border-radius:16px;
+    background: linear-gradient(135deg, var(--blue), var(--blue2));
+    display:flex; align-items:center; justify-content:center;
+    font-size:22px; font-weight:900; flex-shrink:0;
+    box-shadow: 0 8px 32px rgba(26,106,223,0.3);
+  }
+  .step-num.gold-num {
+    background: linear-gradient(135deg, var(--gold), var(--gold2));
+    color:#000;
+    box-shadow: 0 8px 32px rgba(240,201,58,0.3);
+  }
+  .step-content h3 { font-size:21px; font-weight:700; margin-bottom:8px; }
+  .step-content p { color:var(--muted); font-size:15px; line-height:1.75; }
+  .step-content p + p { margin-top:10px; }
+  .step-content ul { color:var(--muted); font-size:15px; line-height:1.75; margin:10px 0 0 20px; }
+  .step-content strong { color: var(--text); }
+  .step-code {
+    margin-top:14px; background:var(--surface); border:1px solid var(--border);
+    border-radius:8px; padding:12px 16px; white-space: pre-wrap;
+    font-family:var(--mono); font-size:13px; color:#60A5FA;
+  }
+  .step-shot {
+    margin-top:18px; border:1px solid var(--border); border-radius:12px; overflow:hidden;
+    max-width: 860px; cursor: zoom-in; background:#EFEAE2;
+  }
+  .step-shot.narrow { max-width: 520px; }
+  .step-shot img { display:block; width:100%; height:auto; }
+  .tip {
+    margin-top:14px; padding:12px 16px; border-radius:10px; font-size:14px; line-height:1.65;
+    background: rgba(240,201,58,0.08); border:1px solid rgba(240,201,58,0.3); color:#F5DC8A;
+  }
+
+  /* ── MODES ── */
+  .modes { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap:22px; margin-top:44px; }
+  .mode { background: var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; }
+  .mode h3 { font-size:20px; margin-bottom:10px; }
+  .mode h3 span { color: var(--gold); }
+  .mode p, .mode li { color: var(--muted); font-size:14.5px; line-height:1.75; }
+  .mode ul { margin:10px 0 0 18px; }
+  .times { width:100%; border-collapse: collapse; margin-top:40px; font-size:15px; }
+  .times th, .times td { text-align:left; padding:14px 16px; border-bottom:1px solid var(--border); }
+  .times th { color: var(--muted); font-size:12px; letter-spacing:1.5px; text-transform:uppercase; }
+  .times td:first-child { font-weight:700; }
+  .times .mono { font-family: var(--mono); color: var(--gold); }
+  .table-wrap { overflow-x:auto; background: var(--card); border:1px solid var(--border); border-radius:16px; margin-top:40px; }
+  .table-wrap .times { margin-top:0; }
+
+  /* ── SCREENSHOTS GALLERY ── */
+  .gallery-bg { background: var(--surface); }
+  .gallery-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px; margin-top: 48px;
+  }
+  .gallery-item {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden;
+    transition: all 0.3s; cursor: zoom-in;
+  }
+  .gallery-item:hover {
+    border-color: var(--gold);
+    transform: translateY(-6px);
+    box-shadow: 0 30px 80px rgba(240,201,58,0.15);
+  }
+  .gallery-item-img {
+    width: 100%; height: 240px; background:#EFEAE2;
+    object-fit: cover; object-position: top left; display: block;
+  }
+  .gallery-item-info { padding: 18px 20px 20px; }
+  .gallery-item-title { font-size: 17px; font-weight: 700; margin-bottom: 6px; color: var(--gold); }
+  .gallery-item-desc { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+  /* ── MODAL ── */
+  .modal {
+    display: none; position: fixed; inset: 0; z-index: 200;
+    background: rgba(0,0,0,0.88); align-items: center; justify-content: center;
+    padding: 24px; cursor: zoom-out;
+  }
+  .modal.active { display: flex; }
+  .modal-inner { position: relative; max-width: 96vw; max-height: 92vh; }
+  .modal-close {
+    position: absolute; top: -14px; right: -14px; width: 40px; height: 40px;
+    background: #1b2436; border: 1px solid var(--gold);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    cursor: pointer; font-size: 20px; color: var(--gold);
+  }
+  .modal-img { max-width: 96vw; max-height: 86vh; width:auto; height:auto; display: block; border-radius: 10px; }
+  .modal-cap { text-align:center; color: var(--muted); font-size:14px; margin-top:10px; }
+
+  /* ── PRICING ── */
+  .pricing-card {
+    background: var(--card); border: 2px solid var(--gold);
+    border-radius: 20px; padding: 44px 40px; text-align: center;
+    margin-top: 48px; max-width: 500px; margin-left: auto; margin-right: auto;
+  }
+  .pricing-badge {
+    display: inline-block; background: rgba(240,201,58,0.2);
+    border: 1px solid var(--gold); color: var(--gold);
+    padding: 8px 16px; border-radius: 8px; font-size: 12px;
+    font-weight: 700; margin-bottom: 16px;
+  }
+  .price { font-size: 64px; font-weight: 900; color: var(--gold);
+           margin: 12px 0; font-family: var(--mono); }
+  .price-sub { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
+  .pricing-features { text-align: left; margin-bottom: 36px; }
+  .pricing-feature {
+    padding: 11px 0; font-size: 14px; color: var(--muted);
+    border-bottom: 1px solid var(--border);
+  }
+  .pricing-feature .check { color: var(--green); font-weight: 700; margin-right: 8px; }
+
+  /* ── FAQ ── */
+  .faq-bg { background: var(--surface); }
+  .faq { margin-top: 48px; max-width: 820px; margin-left: auto; margin-right: auto; }
+  .faq-item { margin-bottom: 16px; }
+  .faq-q {
+    background: var(--card); border: 1px solid var(--border);
+    padding: 18px 20px; border-radius: 12px; font-weight: 700;
+    cursor: pointer; transition: all 0.2s; position: relative; padding-right: 48px;
+  }
+  .faq-q::after { content: '+'; position:absolute; right:20px; top:50%; transform:translateY(-50%); color: var(--gold); font-size:20px; }
+  .faq-q.open::after { content: '–'; }
+  .faq-q:hover { border-color: var(--gold); background: rgba(240,201,58,0.05); }
+  .faq-a {
+    background: rgba(13,21,37,0.5); padding: 18px 20px; border-radius: 12px;
+    font-size: 14.5px; color: var(--muted); line-height: 1.8;
+    margin-top: 8px; display: none;
+  }
+  .faq-a.show { display: block; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--surface); border-top: 1px solid var(--border);
+    padding: 60px 20px 40px; text-align: center;
+  }
+  .footer-logo { font-size: 24px; font-weight: 900; margin-bottom: 12px; }
+  .footer-logo span { color: var(--gold); }
+  .footer-links {
+    display: flex; gap: 24px; justify-content: center;
+    flex-wrap: wrap; margin: 24px 0;
+  }
+  .footer-links a {
+    color: var(--muted); text-decoration: none; font-size: 14px;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { font-size: 12px; color: var(--muted); margin-top: 24px; line-height:1.8; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); }
+                      to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fadeIn 0.6s ease-out; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 860px) {
+    nav { padding: 12px 20px; }
+    .nav-links { display:none; }
+    .hero { padding: 110px 20px 40px; }
+    .gallery-grid, .new-grid { grid-template-columns: 1fr; }
+    .hero-buttons { flex-direction: column; }
+    .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
+    .step { grid-template-columns: 1fr; gap: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">⚡ <b style="font-weight:900">Tatkal<span>Pro</span></b></div>
+  <div class="nav-links">
+    <a href="#whatsnew">What's new</a>
+    <a href="#features">Features</a>
+    <a href="#howto">How to use</a>
+    <a href="#screens">Screenshots</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <a href="https://tatkalpro-buy.netlify.app/" class="nav-cta">🎟️ Buy — ₹699</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content fade-in">
+    <a class="hero-eyebrow" href="#whatsnew">● New: version 1.0.7 is out</a>
+    <h1>
+      Your Tatkal ticket,<br>
+      <span class="accent">booked at the opening second</span>
+    </h1>
+    <p class="hero-sub">
+      TatkalPro logs into IRCTC before the window opens, clicks Search at exactly 10:00 or 11:00, picks your train and class, fills every passenger and takes you to payment. If anything needs a decision, it asks you. It never just stops.
+    </p>
+    <div class="hero-buttons">
+      <a href="https://github.com/tiwarisudheer/tatkalpro-releases/releases/latest/download/TatkalPro_Setup.exe" class="btn-primary"
+         onclick="gtag('event','file_download',{event_category:'Download',event_label:'hero_latest'});">
+        ⬇️ Download free trial
+      </a>
+      <a href="https://tatkalpro-buy.netlify.app/" class="btn-secondary">🎟️ Lifetime license — ₹699</a>
+    </div>
+    <div class="hero-note">Windows 10 / 11 · 5 free booking runs · No sign-up needed</div>
+  </div>
+</div>
+<div style="padding: 0 20px;">
+  <div class="hero-shot fade-in" onclick="openModal('screens/start-booking.png','Start Booking — Automatic mode, READY checklist, live step tracker and log')">
+    <img src="screens/start-booking.png" alt="TatkalPro Start Booking screen with Automatic mode, countdown to 10:00 AM and live log">
+  </div>
+</div>
+
+<!-- WHAT'S NEW -->
+<section id="whatsnew">
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-label">What's new in v1.0.7</div>
+      <div class="section-title">Smarter, faster, and it never stops halfway</div>
+      <div class="section-sub">This is the biggest update since v1.0.2. Existing users: install it over your current version and your settings and license stay.</div>
+    </div>
+    <div class="new-grid">
+      <div class="new-card fade-in">
+        <img src="screens/agent-asks.png" alt="Popup asking which train or class to book" onclick="openModal(this.src,'The agent asks instead of stopping')">
+        <div class="body">
+          <span class="new-tag">NEW</span>
+          <h3>The agent asks instead of stopping</h3>
+          <p>Wrong train or class, no seats, a payment failure or a login problem opens a popup with clear choices, and the booking carries on. Set <strong>backup trains and classes</strong> and it switches to them on its own.</p>
+        </div>
+      </div>
+      <div class="new-card fade-in">
+        <img src="screens/start-booking.png" alt="Automatic mode" onclick="openModal(this.src,'Automatic mode — login at 09:58, Search at 10:00:10')">
+        <div class="body">
+          <span class="new-tag">NEW</span>
+          <h3>Automatic mode</h3>
+          <p>Press Schedule and walk away. TatkalPro logs in 2 minutes before opening and clicks Search at the opening time plus a few seconds you choose: 10:00 for AC, 11:00 for Sleeper and 08:00 for General quota.</p>
+        </div>
+      </div>
+      <div class="new-card fade-in">
+        <img src="screens/route-check.png" alt="Train does not stop at the station you entered" onclick="openModal(this.src,'Wrong station code caught before booking')">
+        <div class="body">
+          <span class="new-tag">NEW</span>
+          <h3>Catches wrong station codes</h3>
+          <p>Typing <strong>KY</strong> (Kareli) instead of <strong>KYN</strong> (Kalyan) is the most common mistake. TatkalPro shows the station name under each box, checks that your train really stops there, and fixes it in one click.</p>
+        </div>
+      </div>
+      <div class="new-card fade-in">
+        <img src="screens/journey.png" alt="Journey page" onclick="openModal(this.src,'Journey page with station names and backup choices')">
+        <div class="body">
+          <span class="new-tag">FASTER</span>
+          <h3>Faster login and booking</h3>
+          <p>Login is checked field by field and types the captcha only when IRCTC shows one. Book Now and the passenger page react the moment IRCTC responds, with no fixed waits. Already logged in? It skips login.</p>
+        </div>
+      </div>
+      <div class="new-card fade-in">
+        <div style="height:240px;background:#0A1220;border-bottom:1px solid var(--border);padding:22px;font-family:var(--mono);font-size:12.5px;line-height:1.9;color:#4ADE80;overflow:hidden">[10:00:41] 📋 Passenger details page<br>[10:01:02] <span style="color:#F5C04A">⚠ IRCTC showed 'Sorry!!! Please Try again'</span><br>[10:01:02] 🔁 Logging in again and restarting the booking<br>[10:01:05] ✅ Logged in again — restarting the booking from the search<br>[10:01:06] 🔍 KYN → GWL | 3A | TATKAL<br>[10:01:08] 🚂 Found train 22221, class 3A<br>[10:01:09] ✓ On passenger page!</div>
+        <div class="body">
+          <span class="new-tag">NEW</span>
+          <h3>Recovers when IRCTC logs you out</h3>
+          <p>If IRCTC shows "Sorry!!! Please Try again" or "session expired" at any step, TatkalPro logs in again and restarts the booking by itself. Once payment has started it never rebooks on its own, so you can't pay twice.</p>
+        </div>
+      </div>
+      <div class="new-card fade-in">
+        <img src="screens/history.png" alt="Booking history" onclick="openModal(this.src,'Booking history with PNRs')">
+        <div class="body">
+          <span class="new-tag">EASIER</span>
+          <h3>Clearer screens, automatic updates</h3>
+          <p>A READY checklist before you start, a live step tracker, auto-save, examples in every field, and IRCTC's language popup closed for you. TatkalPro also tells you when a new version is available.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" style="background: var(--surface);">
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-label">Features</div>
+      <div class="section-title">Everything the Tatkal morning needs</div>
+    </div>
+    <div class="features-grid fade-in">
+      <div class="feature-card">
+        <div class="feature-icon">⏰</div>
+        <div class="feature-title">Right on time</div>
+        <div class="feature-desc">AC Tatkal at 10:00 AM, Sleeper Tatkal at 11:00 AM, General quota at 8:00 AM, 60 days ahead. Live countdowns on the Start Booking page.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔁</div>
+        <div class="feature-title">Backup trains and classes</div>
+        <div class="feature-desc">First choice gone? It moves straight to your next train or class with no lost seconds, then asks you if none are left.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <div class="feature-title">Asks, never stops</div>
+        <div class="feature-desc">Any problem becomes a popup with choices: try again, pick another train, finish yourself in Chrome, or stop.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🚉</div>
+        <div class="feature-title">Station and route check</div>
+        <div class="feature-desc">Station names shown as you type, and a route check before start, so a two-letter typo can't cost you the ticket.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧠</div>
+        <div class="feature-title">AI train check and Train Scout</div>
+        <div class="feature-desc">"Check Train & Date" verifies the train runs on your date in your class. Train Scout scans every train on your route for live Tatkal availability.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👥</div>
+        <div class="feature-title">Up to 6 passengers</div>
+        <div class="feature-desc">Name, age, gender, berth and food preference, saved once and filled in seconds every time.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💳</div>
+        <div class="feature-title">Your payment method</div>
+        <div class="feature-desc">Cards, IRCTC e-Wallet, BHIM/UPI, PhonePe, Paytm or Net Banking. The agent takes you to the payment step; you approve the payment.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-title">Private and secure</div>
+        <div class="feature-desc">Your IRCTC and payment details are stored only on your PC, encrypted. Licenses are verified with a digital signature.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTOMATIC vs MANUAL -->
+<section>
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-label">Two ways to book</div>
+      <div class="section-title">Automatic or Manual: you choose</div>
+    </div>
+    <div class="modes fade-in">
+      <div class="mode">
+        <h3>⏱ <span>Automatic</span></h3>
+        <p>Best for Tatkal mornings. Set it up the night before, press <strong>Schedule</strong>, and keep the PC on.</p>
+        <ul>
+          <li>Logs into IRCTC 2 minutes before opening</li>
+          <li>Clicks Search at opening + the seconds you choose (default 10)</li>
+          <li>Press Stop at any time to cancel the schedule</li>
+        </ul>
+      </div>
+      <div class="mode">
+        <h3>▶ <span>Manual</span></h3>
+        <p>Starts the moment you press <strong>Start Now</strong>. Good for General quota or any time after opening.</p>
+        <ul>
+          <li>If a window opens within 30 minutes, it logs in now and still clicks Search at the opening time</li>
+          <li>Otherwise it searches immediately</li>
+        </ul>
+      </div>
+    </div>
+    <div class="table-wrap fade-in">
+      <table class="times">
+        <tr><th>Quota</th><th>Booking opens</th><th>Automatic: login</th><th>Automatic: Search</th></tr>
+        <tr><td>Tatkal AC (1A, 2A, 3A, 3E, CC, EC)</td><td>1 day before, 10:00 AM</td><td class="mono">09:58:00</td><td class="mono">10:00:10</td></tr>
+        <tr><td>Tatkal Sleeper (SL, 2S)</td><td>1 day before, 11:00 AM</td><td class="mono">10:58:00</td><td class="mono">11:00:10</td></tr>
+        <tr><td>General quota</td><td>60 days before, 8:00 AM</td><td class="mono">07:58:00</td><td class="mono">08:00:10</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO USE -->
+<section id="howto" style="background: var(--surface);">
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-label">How to use</div>
+      <div class="section-title">From download to booked ticket</div>
+      <div class="section-sub">About 5 minutes to set up the first time. After that, change the date and train and press Schedule.</div>
+    </div>
+
+    <div class="steps">
+
+      <div class="step fade-in">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h3>Download and install</h3>
+          <p>Download <strong>TatkalPro_Setup.exe</strong> (always the latest version) and run it. Everything TatkalPro needs is included: no Python, no extra setup. Already have TatkalPro? Install over it and your settings and license stay.</p>
+          <div class="tip">⚠️ Windows may show <strong>"Windows protected your PC"</strong>. This appears for new apps from small publishers. Click <strong>More info → Run anyway</strong>.</div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num gold-num">2</div>
+        <div class="step-content">
+          <h3>Start the free trial or activate</h3>
+          <p>On first launch, click <strong>Continue Free Trial</strong> for 5 free runs. Bought a license? Paste the key from your email and click <strong>Activate License</strong>. <strong>Buy Lifetime License</strong> opens the buy page. Your <strong>Machine ID</strong> is shown at the bottom of this screen.</p>
+          <div class="step-shot narrow" onclick="openModal('screens/license.png','Free trial / activation screen')"><img src="screens/license.png" alt="TatkalPro license and free trial screen" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h3>Journey: your IRCTC login and the train</h3>
+          <p>Enter your IRCTC username and password, the From and To station codes, journey date, train number, class and quota (TATKAL or GENERAL). The station name appears under each code, so check it says the station you mean.</p>
+          <p>Add <strong>backup classes</strong> and <strong>backup trains</strong> (optional). If your first choice isn't available, the agent switches to them instantly. Everything saves automatically.</p>
+          <div class="step-shot" onclick="openModal('screens/journey.png','Journey page')"><img src="screens/journey.png" alt="Journey page with station names and backup choices" loading="lazy"></div>
+          <div class="step-shot" onclick="openModal('screens/station-warning.png','Wrong station warning')"><img src="screens/station-warning.png" alt="Warning: KY is Kareli, did you mean KYN" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num gold-num">4</div>
+        <div class="step-content">
+          <h3>Passengers</h3>
+          <p>Click <strong>Add Passenger</strong> and enter name, age, gender, berth preference and food choice. You can add up to 6. Use names exactly as on the ID the passenger will carry.</p>
+          <div class="step-shot" onclick="openModal('screens/passengers.png','Passengers page')"><img src="screens/passengers.png" alt="Passengers page with two passengers" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num">5</div>
+        <div class="step-content">
+          <h3>Payment</h3>
+          <p>Pick how you'll pay: credit or debit card, IRCTC e-Wallet, BHIM/UPI, PhonePe, Paytm or Net Banking. Details stay on your PC. The agent takes you to the payment step and you approve the payment (UPI PIN, OTP or QR scan).</p>
+          <div class="step-shot" onclick="openModal('screens/payment.png','Payment page')"><img src="screens/payment.png" alt="Payment method selection" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num gold-num">6</div>
+        <div class="step-content">
+          <h3>Check the train (recommended)</h3>
+          <p>Click <strong>Check Train & Date</strong> in the left menu. TatkalPro confirms the train runs on your date and has your class. Want the best odds? Open <strong>Train Scout</strong> to see live Tatkal availability for every train on your route.</p>
+          <div class="step-shot" onclick="openModal('screens/train-scout.png','Train Scout')"><img src="screens/train-scout.png" alt="Train Scout page" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num">7</div>
+        <div class="step-content">
+          <h3>Start Booking: check READY, choose a mode, press the button</h3>
+          <p>Every item in the <strong>READY</strong> row should show a tick. Choose <strong>Automatic</strong> and press <strong>Schedule</strong>, or <strong>Manual</strong> and press <strong>Start Now</strong>. TatkalPro opens its own Chrome window on IRCTC. Leave that window open and keep the PC awake.</p>
+          <p>The step tracker and live log show exactly what's happening: Login → Search → Train & class → Passengers → Payment → PNR.</p>
+          <div class="step-shot" onclick="openModal('screens/start-booking.png','Start Booking page')"><img src="screens/start-booking.png" alt="Start Booking page with Automatic mode and live log" loading="lazy"></div>
+          <div class="step-code">[09:58:00] Logging into IRCTC...
+[09:58:03] ✅ Logged in successfully
+[10:00:10] 🔍 KYN → GWL | 3A | TATKAL
+[10:00:12] 🚂 Found train 22221, class 3A
+[10:00:13] ✓ On passenger page!
+[10:00:19] ✓ Moved to: review booking</div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num gold-num">8</div>
+        <div class="step-content">
+          <h3>Answer if it asks, then pay</h3>
+          <p>If something needs a decision (no seats in your class, a station mismatch, a payment problem), a popup appears with choices. Pick one and the agent continues. You can always choose to finish yourself in Chrome; the agent keeps watching and saves the PNR.</p>
+          <p>IRCTC asks for an <strong>OTP on your Aadhaar-linked mobile</strong> for every Tatkal booking. Type it in the Chrome window and the agent clicks Continue for you. Then approve the payment.</p>
+          <div class="step-shot narrow" onclick="openModal('screens/agent-asks.png','The agent asks you')"><img src="screens/agent-asks.png" alt="Popup: train or class not available, pick one" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="step fade-in">
+        <div class="step-num">9</div>
+        <div class="step-content">
+          <h3>Ticket booked: PNR saved</h3>
+          <p>The PNR appears in the log and in <strong>Booking History</strong>, along with your success rate and every past booking.</p>
+          <div class="step-shot" onclick="openModal('screens/history.png','Booking History')"><img src="screens/history.png" alt="Booking history with PNRs" loading="lazy"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SCREENSHOTS GALLERY -->
+<section id="screens" class="gallery-bg" style="background: var(--bg);">
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-label">Screenshots</div>
+      <div class="section-title">TatkalPro v1.0.7</div>
+      <div class="section-sub">Real screens from the current version, with sample data. Click any screenshot to enlarge it.</div>
+    </div>
+    <div class="gallery-grid fade-in">
+      <div class="gallery-item" onclick="openModal('screens/start-booking.png','Start Booking')">
+        <img class="gallery-item-img" src="screens/start-booking.png" alt="Start Booking" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Start Booking</div>
+          <div class="gallery-item-desc">Countdowns, Automatic / Manual, READY checklist, step tracker and live log.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/journey.png','Journey')">
+        <img class="gallery-item-img" src="screens/journey.png" alt="Journey" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Journey</div>
+          <div class="gallery-item-desc">IRCTC login, stations with names, date, train, class, quota and backups.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/agent-asks.png','The agent asks you')">
+        <img class="gallery-item-img" src="screens/agent-asks.png" alt="Agent question popup" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">The agent asks you</div>
+          <div class="gallery-item-desc">No dead ends: pick another train or class, retry, finish in Chrome, or stop.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/route-check.png','Route check')">
+        <img class="gallery-item-img" src="screens/route-check.png" alt="Route check dialog" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Route check</div>
+          <div class="gallery-item-desc">Catches a station your train doesn't stop at and offers the right one.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/passengers.png','Passengers')">
+        <img class="gallery-item-img" src="screens/passengers.png" alt="Passengers" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Passengers</div>
+          <div class="gallery-item-desc">Up to 6 passengers with berth and food preferences.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/payment.png','Payment')">
+        <img class="gallery-item-img" src="screens/payment.png" alt="Payment" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Payment</div>
+          <div class="gallery-item-desc">Cards, e-Wallet, UPI, PhonePe, Paytm or Net Banking, stored only on your PC.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/train-scout.png','Train Scout')">
+        <img class="gallery-item-img" src="screens/train-scout.png" alt="Train Scout" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Train Scout</div>
+          <div class="gallery-item-desc">Live Tatkal availability for every train on your route, all classes.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/history.png','Booking History')">
+        <img class="gallery-item-img" src="screens/history.png" alt="Booking History" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Booking History</div>
+          <div class="gallery-item-desc">Every booking with PNR, route, class and passengers, plus your success rate.</div></div>
+      </div>
+      <div class="gallery-item" onclick="openModal('screens/license.png','Free trial and activation')">
+        <img class="gallery-item-img" src="screens/license.png" alt="License screen" loading="lazy">
+        <div class="gallery-item-info"><div class="gallery-item-title">Free trial and activation</div>
+          <div class="gallery-item-desc">5 free runs, then activate your lifetime key in one click.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="imageModal" onclick="closeModal()">
+  <div class="modal-inner" onclick="event.stopPropagation()">
+    <div class="modal-close" onclick="closeModal()">✕</div>
+    <img id="modalImage" class="modal-img" src="" alt="">
+    <div id="modalCap" class="modal-cap"></div>
+  </div>
+</div>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container" style="text-align:center">
+    <div class="fade-in">
+      <div class="section-label">Pricing</div>
+      <div class="section-title">One price. Lifetime access.</div>
+      <div class="section-sub" style="margin:0 auto">No subscription and no hidden fees. Try 5 runs free first. One license per PC.</div>
+    </div>
+    <div class="pricing-card fade-in">
+      <div class="pricing-badge">🎟️ Lifetime License</div>
+      <div class="price">₹699</div>
+      <div class="price-sub">One-time payment · No renewal · 1 PC</div>
+      <div class="pricing-features">
+        <div class="pricing-feature"><span class="check">✓</span> Automatic &amp; Manual booking: Tatkal AC, Sleeper and General quota</div>
+        <div class="pricing-feature"><span class="check">✓</span> Backup trains &amp; classes, with popups instead of failures</div>
+        <div class="pricing-feature"><span class="check">✓</span> Station and route check before every booking</div>
+        <div class="pricing-feature"><span class="check">✓</span> Automatic re-login if IRCTC logs you out</div>
+        <div class="pricing-feature"><span class="check">✓</span> AI train check &amp; Train Scout</div>
+        <div class="pricing-feature"><span class="check">✓</span> Unlimited bookings, up to 6 passengers each</div>
+        <div class="pricing-feature"><span class="check">✓</span> All future updates included</div>
+        <div class="pricing-feature"><span class="check">✓</span> WhatsApp &amp; email support</div>
+      </div>
+      <a href="https://tatkalpro-buy.netlify.app/" class="btn-primary" style="justify-content:center; font-size:18px; padding:20px 40px; width:100%;">
+        Buy Now — ₹699 →
+      </a>
+      <p style="color:var(--muted); font-size:13px; margin-top:16px;">
+        Pay by UPI (GPay / PhonePe / Paytm) · License key emailed once your payment is verified
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq-bg">
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-label">FAQ</div>
+      <div class="section-title">Common questions</div>
+    </div>
+    <div class="faq fade-in">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">I already use TatkalPro. How do I get v1.0.7?</div>
+        <div class="faq-a">Download the latest installer from this page and run it over your current version. Your journey, passengers, payment settings and license are kept. From v1.0.7 on, TatkalPro tells you itself when a new version is available.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Does the agent start by itself at 10:00?</div>
+        <div class="faq-a">Yes, in <strong>Automatic</strong> mode. Press Schedule any time before opening. It logs in at 09:58 (10:58 for Sleeper, 07:58 for General) and clicks Search at the opening time plus your chosen seconds. Keep the PC on and TatkalPro open. In <strong>Manual</strong> mode it starts when you press Start Now.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What do I need for Tatkal now? (Aadhaar)</div>
+        <div class="faq-a">IRCTC allows Tatkal booking online only from accounts verified with Aadhaar, and asks for an OTP on the Aadhaar-linked mobile during every Tatkal booking. Make sure your IRCTC profile is Aadhaar-verified and keep that phone with you. You type the OTP in the Chrome window, and TatkalPro clicks Continue.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What if my train or class has no seats?</div>
+        <div class="faq-a">Add backup classes and trains on the Journey page and the agent switches to them instantly. If none are left, it shows you the trains IRCTC lists and asks what to book, or you can stop.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What if IRCTC logs me out or shows "Sorry!!! Please Try again"?</div>
+        <div class="faq-a">TatkalPro checks the IRCTC page every second. If the session ends before payment, it logs in again and restarts the booking automatically. If it happens after payment has started, it never rebooks on its own: it asks you to check IRCTC's booked tickets first, so you never pay twice.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Windows says "Windows protected your PC". Is it safe?</div>
+        <div class="faq-a">Windows shows this for new apps from small publishers that aren't yet well known to Microsoft. Click <strong>More info → Run anyway</strong> to install.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Is my IRCTC password safe?</div>
+        <div class="faq-a">Your IRCTC and payment details are stored encrypted on your own PC and used only to fill IRCTC's own pages in your Chrome. They are never uploaded. The license check sends only your license key and a machine ID.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Does TatkalPro guarantee a confirmed ticket?</div>
+        <div class="faq-a">No tool can guarantee a ticket. Seats depend on IRCTC and how many people book in that second. TatkalPro makes sure you're logged in, searching on time and moving through every step as fast as IRCTC allows, without mistakes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can I use one license on two PCs?</div>
+        <div class="faq-a">Each license is for 1 PC. If you change PCs, contact support and we'll move it for you.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How do I activate after buying?</div>
+        <div class="faq-a">Pay by UPI on the buy page and submit the form. Your license key is emailed once the payment is verified. Open TatkalPro, paste the key and click <strong>Activate License</strong>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">⚡ Tatkal<span>Pro</span></div>
+  <p style="color:var(--muted); font-size:14px; margin-bottom:16px;">Automatic IRCTC Tatkal &amp; General quota booking for Windows · Version 1.0.7</p>
+  <div class="footer-links">
+    <a href="https://github.com/tiwarisudheer/tatkalpro-releases/releases/latest/download/TatkalPro_Setup.exe">Download</a>
+    <a href="https://github.com/tiwarisudheer/tatkalpro-releases/releases">Release notes</a>
+    <a href="https://tatkalpro-buy.netlify.app/">Buy License</a>
+    <a href="https://tatkalpro-activate.netlify.app">Activate</a>
+    <a href="mailto:tatkalprosupport@gmail.com">Support Email</a>
+    <a href="https://wa.me/919833139128">WhatsApp Support</a>
+  </div>
+  <div class="footer-copy">© 2026 TatkalPro by Sudheer Tiwari · tatkalprosupport@gmail.com · +91 98331 39128 (Mon–Sat, 10 AM – 7 PM IST)<br>
+  TatkalPro is an independent tool and is not affiliated with IRCTC or Indian Railways. Screenshots show sample data.</div>
+</footer>
+
+<script>
+function openModal(src, caption) {
+  document.getElementById('modalImage').src = src;
+  document.getElementById('modalCap').textContent = caption || '';
+  document.getElementById('imageModal').classList.add('active');
+}
+function closeModal() {
+  document.getElementById('imageModal').classList.remove('active');
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+function toggleFaq(el) {
+  el.classList.toggle('open');
+  el.nextElementSibling.classList.toggle('show');
+}
+</script>
+</body>
+</html>
