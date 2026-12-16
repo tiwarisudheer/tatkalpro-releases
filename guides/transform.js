@@ -1,5 +1,5 @@
 // Runs on https://tatkalpro-guides.netlify.app (same origin as the live pages).
-// Builds the v1.0.10 guide files and returns {text:{path:html}, b64:{path:dataURL}}.
+// Builds the v1.0.11 guide files and returns {text:{path:html}, b64:{path:dataURL}}.
 window.tpBuildGuides = async function () {
   const P = window.TP_PATCH;
   const get = async p => (await (await fetch(p, {cache: "no-store"})).text())
@@ -21,7 +21,7 @@ window.tpBuildGuides = async function () {
   out.b64["/img/logo.png"] = home.imgs[0];
   let h = home.sk.replace("__IMG_0__", "/img/logo.png");
   must(h.includes('class="footer"'), "home footer");
-  h = h.replace('<div class="footer">', '<div class="footer">Updated for <b>TatkalPro v1.0.10</b> &nbsp;·&nbsp; ');
+  h = h.replace('<div class="footer">', '<div class="footer">Updated for <b>TatkalPro v1.0.11</b> &nbsp;·&nbsp; ');
   out.text["/index.html"] = h;
 
   // ── Installation guide ──
