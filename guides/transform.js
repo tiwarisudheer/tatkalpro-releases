@@ -58,6 +58,7 @@ window.tpBuildGuides = async function () {
     "const BONUS_IMG = " + JSON.stringify({train: "/img/app-train-scout.png"}) + ";" + t.slice(mB);
   const dh = dataBlock(t);
   for (const l of LANGS) Object.assign(dh.DATA[l], P.HOWTO[l]);
+  for (const l of LANGS) dh.DATA[l].steps[7].note = P.STEP8_NOTE[l];
   t = swapData(t, dh, dh.DATA);
   const line = '<div class="timing-line">${d.timingNonAc}</div>';
   must(t.includes(line), "timing renderer");

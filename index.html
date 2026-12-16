@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TatkalPro v1.0.7 — Automatic IRCTC Tatkal Booking for Windows</title>
+<title>TatkalPro v1.0.8 — Automatic IRCTC Tatkal Booking for Windows</title>
 <meta name="description" content="TatkalPro books IRCTC Tatkal and General quota tickets for you: logs in early, searches at the exact opening second, fills passengers and takes you to payment. 5 free runs, ₹699 lifetime.">
 
   <!-- Google tag (gtag.js) -->
@@ -358,7 +358,7 @@
 <div class="hero">
   <div class="hero-bg"></div>
   <div class="hero-content fade-in">
-    <a class="hero-eyebrow" href="#whatsnew">● New: version 1.0.7 is out</a>
+    <a class="hero-eyebrow" href="#whatsnew">● New: version 1.0.8 — now works with IRCTC's new website too</a>
     <h1>
       Your Tatkal ticket,<br>
       <span class="accent">booked at the opening second</span>
@@ -386,17 +386,33 @@
 <section id="whatsnew">
   <div class="container">
     <div class="fade-in">
-      <div class="section-label">What's new in v1.0.7</div>
+      <div class="section-label">What's new in v1.0.8</div>
       <div class="section-title">Smarter, faster, and it never stops halfway</div>
-      <div class="section-sub">This is the biggest update since v1.0.2. Existing users: install it over your current version and your settings and license stay.</div>
+      <div class="section-sub">Existing users: install it over your current version and your settings and license stay.</div>
     </div>
     <div class="new-grid">
+      <div class="new-card fade-in">
+        <img src="screens/start-booking.png" alt="IRCTC website choice: Classic or New (beta)" onclick="openModal(this.src,'Choose the IRCTC website: Classic or New (beta)')">
+        <div class="body">
+          <span class="new-tag">NEW IN 1.0.8</span>
+          <h3>Classic or new IRCTC website</h3>
+          <p>IRCTC is launching a new design (irctc.co.in/eticket). Under <strong>IRCTC WEBSITE</strong> choose <strong>Classic</strong> or <strong>New (beta)</strong> — TatkalPro logs in, searches, books your train and class, adds passengers and takes you to payment on the one you pick.</p>
+        </div>
+      </div>
+      <div class="new-card fade-in">
+        <div style="height:240px;background:#0A1220;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:center;gap:18px;font-size:64px">💻 📱 🖥️</div>
+        <div class="body">
+          <span class="new-tag">NEW IN 1.0.8</span>
+          <h3>Works on every screen</h3>
+          <p>Small laptops and tablets included: TatkalPro logs in even when IRCTC hides the LOGIN button behind the ☰ menu, the Start Booking page scrolls, and questions appear right inside the TatkalPro window.</p>
+        </div>
+      </div>
       <div class="new-card fade-in">
         <img src="screens/agent-asks.png" alt="Popup asking which train or class to book" onclick="openModal(this.src,'The agent asks instead of stopping')">
         <div class="body">
           <span class="new-tag">NEW</span>
           <h3>The agent asks instead of stopping</h3>
-          <p>Wrong train or class, no seats, a payment failure or a login problem opens a popup with clear choices, and the booking carries on. Set <strong>backup trains and classes</strong> and it switches to them on its own.</p>
+          <p>Wrong train or class, no seats, a payment failure or a login problem shows a question with clear choices at the top of Start Booking, and the booking carries on. Set <strong>backup trains and classes</strong> and it switches to them on its own.</p>
         </div>
       </div>
       <div class="new-card fade-in">
@@ -603,7 +619,7 @@
         <div class="step-num">7</div>
         <div class="step-content">
           <h3>Start Booking: check READY, choose a mode, press the button</h3>
-          <p>Every item in the <strong>READY</strong> row should show a tick. Choose <strong>Automatic</strong> and press <strong>Schedule</strong>, or <strong>Manual</strong> and press <strong>Start Now</strong>. TatkalPro opens its own Chrome window on IRCTC. Leave that window open and keep the PC awake.</p>
+          <p>Every item in the <strong>READY</strong> row should show a tick. Under <strong>IRCTC WEBSITE</strong> keep <strong>Classic</strong> or pick <strong>New (beta)</strong>. Choose <strong>Automatic</strong> and press <strong>Schedule</strong>, or <strong>Manual</strong> and press <strong>Start Now</strong>. TatkalPro opens its own Chrome window on IRCTC. Leave that window open and keep the PC awake.</p>
           <p>The step tracker and live log show exactly what's happening: Login → Search → Train & class → Passengers → Payment → PNR.</p>
           <div class="step-shot" onclick="openModal('screens/start-booking.png','Start Booking page')"><img src="screens/start-booking.png" alt="Start Booking page with Automatic mode and live log" loading="lazy"></div>
           <div class="step-code">[09:58:00] Logging into IRCTC...
@@ -619,7 +635,7 @@
         <div class="step-num gold-num">8</div>
         <div class="step-content">
           <h3>Answer if it asks, then pay</h3>
-          <p>If something needs a decision (no seats in your class, a station mismatch, a payment problem), a popup appears with choices. Pick one and the agent continues. You can always choose to finish yourself in Chrome; the agent keeps watching and saves the PNR.</p>
+          <p>If something needs a decision (no seats in your class, a station mismatch, a payment problem), a question with choices appears at the top of the Start Booking page and TatkalPro comes to the front. Pick one and the agent continues. You can always choose to finish yourself in Chrome; the agent keeps watching and saves the PNR.</p>
           <p>IRCTC asks for an <strong>OTP on your Aadhaar-linked mobile</strong> for every Tatkal booking. Type it in the Chrome window and the agent clicks Continue for you. Then approve the payment.</p>
           <div class="step-shot narrow" onclick="openModal('screens/agent-asks.png','The agent asks you')"><img src="screens/agent-asks.png" alt="Popup: train or class not available, pick one" loading="lazy"></div>
         </div>
@@ -643,7 +659,7 @@
   <div class="container">
     <div class="fade-in">
       <div class="section-label">Screenshots</div>
-      <div class="section-title">TatkalPro v1.0.7</div>
+      <div class="section-title">TatkalPro v1.0.8</div>
       <div class="section-sub">Real screens from the current version, with sample data. Click any screenshot to enlarge it.</div>
     </div>
     <div class="gallery-grid fade-in">
@@ -746,8 +762,12 @@
     </div>
     <div class="faq fade-in">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">I already use TatkalPro. How do I get v1.0.7?</div>
+        <div class="faq-q" onclick="toggleFaq(this)">I already use TatkalPro. How do I get the latest version?</div>
         <div class="faq-a">Download the latest installer from this page and run it over your current version. Your journey, passengers, payment settings and license are kept. From v1.0.7 on, TatkalPro tells you itself when a new version is available.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Classic or New IRCTC website — which should I choose?</div>
+        <div class="faq-a">IRCTC currently runs two websites: the <strong>classic</strong> one (irctc.co.in/nget) and a <strong>new design in beta</strong> (irctc.co.in/eticket). TatkalPro can book on either. Classic is the default and the most tested. Choose <strong>New (beta)</strong> if you already book on IRCTC's new site or the classic one is slow for you. You can switch any time in Start Booking.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Does the agent start by itself at 10:00?</div>
@@ -792,7 +812,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">⚡ Tatkal<span>Pro</span></div>
-  <p style="color:var(--muted); font-size:14px; margin-bottom:16px;">Automatic IRCTC Tatkal &amp; General quota booking for Windows · Version 1.0.7</p>
+  <p style="color:var(--muted); font-size:14px; margin-bottom:16px;">Automatic IRCTC Tatkal &amp; General quota booking for Windows · Version 1.0.8</p>
   <div class="footer-links">
     <a href="https://github.com/tiwarisudheer/tatkalpro-releases/releases/latest/download/TatkalPro_Setup.exe">Download</a>
     <a href="https://github.com/tiwarisudheer/tatkalpro-releases/releases">Release notes</a>
