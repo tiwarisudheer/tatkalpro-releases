@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.11",
+  "latest": "1.0.12",
   "min_supported": "1.0.0",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.11/TatkalPro_Setup_v1.0.11.exe",
-  "sha256": "9c6deb6948f31e221da80deae4c3f578311b4fd600f8b76f12f969a7fb95ce9e",
-  "notes": "## TatkalPro v1.0.11\n\n### Fixed\n- **Cancel ticket on IRCTC's new website.** TatkalPro reloaded the page to open your bookings, and on the new site a reload logs you out. That's why it stopped at \"Open the cancel screen\". It now moves inside the IRCTC site without reloading and stays logged in. If IRCTC does ask to log in, TatkalPro logs in first. Then it opens **My Transactions \u2192 Bookings**, clicks your ticket, chooses **Cancel** from the ticket's menu, selects the passengers, presses Cancel Ticket and shows you the refund. Nothing is cancelled until you press **Yes \u2014 cancel this ticket**.\n- If you open the cancel screen yourself, TatkalPro now waits until it's really open before continuing. Before, it could carry on with 0 passengers selected.\n- **Add money to eWallet** uses the same in-site navigation, so it also stays logged in.\n\n### Install / update\nDownload **TatkalPro_Setup_v1.0.11.exe** below and run it. It installs over your current version and keeps your settings and license.\n\nSupport: tatkalprosupport@gmail.com \u00b7 WhatsApp +91 98331 39128",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.12/TatkalPro_Setup_v1.0.12.exe",
+  "sha256": "b12b25bfc7b9f7fc1f04384422c9507e6c590b516ef5d9bf64e6b10231787786",
+  "notes": "## TatkalPro v1.0.12\n\n### Security\n- **No API keys inside TatkalPro any more.** Captcha auto-solve and AI train analysis now run through the TatkalPro licence server. The app sends a token made from your licence and your PC instead of a key, so nothing secret can be pulled out of the installer. Both features keep working as before, during the trial too.\n- If you entered your **own** 2Captcha, OpenAI or Anthropic key in TatkalPro, it is still used directly.\n- **Privacy check on every build.** Before an installer is made, TatkalPro's build checks that no personal data or keys would ship: saved settings, logins, cards, passengers, booking history, licence files or logs. If anything is found, the build stops.\n\n### Install / update\nDownload **TatkalPro_Setup_v1.0.12.exe** below and run it. It installs over your current version and keeps your settings and license.\n\nSupport: tatkalprosupport@gmail.com \u00b7 WhatsApp +91 98331 39128",
   "rollback": {
-    "version": "1.0.10",
-    "deploy_sha": "a9854f6556d16f351cad51f773b369b756bd5b9a"
+    "version": "1.0.11",
+    "deploy_sha": "a80169580c30fc40f14e4305c17fb3076991ff9f"
   }
 }
