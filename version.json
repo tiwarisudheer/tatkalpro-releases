@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.12",
+  "latest": "1.0.13",
   "min_supported": "1.0.0",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.12/TatkalPro_Setup_v1.0.12.exe",
-  "sha256": "b12b25bfc7b9f7fc1f04384422c9507e6c590b516ef5d9bf64e6b10231787786",
-  "notes": "## TatkalPro v1.0.12\n\n### Security\n- **No API keys inside TatkalPro any more.** Captcha auto-solve and AI train analysis now run through the TatkalPro licence server. The app sends a token made from your licence and your PC instead of a key, so nothing secret can be pulled out of the installer. Both features keep working as before, during the trial too.\n- If you entered your **own** 2Captcha, OpenAI or Anthropic key in TatkalPro, it is still used directly.\n- **Privacy check on every build.** Before an installer is made, TatkalPro's build checks that no personal data or keys would ship: saved settings, logins, cards, passengers, booking history, licence files or logs. If anything is found, the build stops.\n\n### Install / update\nDownload **TatkalPro_Setup_v1.0.12.exe** below and run it. It installs over your current version and keeps your settings and license.\n\nSupport: tatkalprosupport@gmail.com \u00b7 WhatsApp +91 98331 39128",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.13/TatkalPro_Setup_v1.0.13.exe",
+  "sha256": "e9975a8832ce5e8a165394d890f76d679c667f39eb73e05a95e35bd23ee16cfd",
+  "notes": "## TatkalPro v1.0.13\n\n### Fixed \u2014 IRCTC new website at Tatkal time (now works like the classic site)\n- **Refresh no longer gets stuck.** After Refresh, TatkalPro waits until IRCTC has actually shown the seats. If IRCTC is still loading after a few seconds, it clicks Refresh again. Before, it waited only 12 seconds and then gave up.\n- **BOOK is pressed again and again until the passenger page opens.** That's up to 10 minutes, the same as on the classic site.\n- **Old \"NOT AVAILABLE\" text at opening time is ignored.** Just before and at 10:00 / 11:00, IRCTC can still show the status from before Tatkal opened. TatkalPro now keeps refreshing and pressing BOOK for 90 seconds before it decides the seats are gone and tries your backup train or class.\n- **IRCTC popups are handled.** Confirmation popups get **Yes / OK** clicked. \"Booking not yet started\", \"not allowed\" and \"busy / try again\" messages are closed, and TatkalPro retries.\n- **The train list is waited for properly.** If it doesn't appear, Search is clicked again every 15 seconds for up to a minute before you're asked.\n- **Passenger details start only on the real passenger page.** If you answer \"continue\" while IRCTC is still on the train list, TatkalPro keeps trying BOOK instead of filling passengers on the wrong page.\n\n### Install / update\nDownload **TatkalPro_Setup_v1.0.13.exe** below and run it. It installs over your current version and keeps your settings and license.\n\nSupport: tatkalprosupport@gmail.com \u00b7 WhatsApp +91 98331 39128",
   "rollback": {
-    "version": "1.0.11",
-    "deploy_sha": "a80169580c30fc40f14e4305c17fb3076991ff9f"
+    "version": "1.0.12",
+    "deploy_sha": "9481b0f62e4c7b7b3601cf86ad644802e890d208"
   }
 }
