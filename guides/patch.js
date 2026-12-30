@@ -9,7 +9,7 @@ en: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) opens at <b>11:00 AM</b>. Automatic mode logs in at <b>10:58</b> and clicks Search at <b>11:00:10</b>.",
  timingGen: "<b>General quota</b> opens at <b>8:00 AM</b>, 60 days before travel (login 7:58, Search 8:00:10). In Automatic mode click <b>SCHEDULE</b> any time before — just keep the PC on.",
  steps: [
-  {t:"Open TatkalPro", b:"Double-click the <b>TatkalPro</b> icon on your Desktop. The first time, click <b>\"Continue Free Trial\"</b> (5 free runs) or paste your License Key and click <b>\"Activate License\"</b>."},
+  {t:"Open TatkalPro", b:"Double-click the <b>TatkalPro</b> icon on your Desktop. The first time, click <b>\"Continue Free Trial\"</b> (7-day free trial) or paste your License Key and click <b>\"Activate License\"</b>."},
   {t:"Chrome opens by itself — keep it open", b:"TatkalPro opens its own Chrome window on IRCTC, closes the language popup and logs in for you. <b>Do not close this Chrome window</b> while booking.", note:"Works on every screen — even small laptops where IRCTC hides the LOGIN button behind the ☰ menu."},
   {t:"Fill \"1. Journey\"", b:"Enter your IRCTC <b>Username</b> and <b>Password</b>, then From and To <b>station codes</b>, Journey Date, Train Number, Class and Quota (<b>TATKAL</b> or <b>GENERAL</b>). Check the station name shown under each code.", note:"Optional: add <b>Backup classes</b> and <b>Backup trains</b>. If your first choice is not available, TatkalPro switches to them automatically."},
   {t:"Add passengers in \"2. Passengers\"", b:"Click <b>\"Add Passenger\"</b> and enter Full Name, Age, Gender, Berth and Food preference. You can add up to 6 passengers."},
@@ -30,7 +30,7 @@ hi: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>सुबह 11:00</b> बजे खुलता है। Automatic mode <b>10:58</b> पर login करता है और <b>11:00:10</b> पर Search दबाता है।",
  timingGen: "<b>General quota</b> यात्रा से 60 दिन पहले <b>सुबह 8:00</b> बजे खुलता है (login 7:58, Search 8:00:10)। Automatic mode में पहले कभी भी <b>SCHEDULE</b> दबा दें — बस PC चालू रखें।",
  steps: [
-  {t:"TatkalPro खोलें", b:"Desktop पर <b>TatkalPro</b> icon पर double-click करें। पहली बार <b>\"Continue Free Trial\"</b> (5 free runs) दबाएं, या अपनी License Key डालकर <b>\"Activate License\"</b> दबाएं।"},
+  {t:"TatkalPro खोलें", b:"Desktop पर <b>TatkalPro</b> icon पर double-click करें। पहली बार <b>\"Continue Free Trial\"</b> (7-day free trial) दबाएं, या अपनी License Key डालकर <b>\"Activate License\"</b> दबाएं।"},
   {t:"Chrome अपने आप खुलेगा — इसे बंद न करें", b:"TatkalPro IRCTC पर अपनी Chrome window खोलता है, भाषा वाला popup बंद करता है और आपके लिए login करता है। Booking के दौरान <b>यह Chrome window बंद न करें</b>।", note:"हर screen पर काम करता है — छोटे laptop पर भी, जहाँ IRCTC LOGIN बटन को ☰ menu में छिपा देता है।"},
   {t:"\"1. Journey\" भरें", b:"अपना IRCTC <b>Username</b> और <b>Password</b> डालें, फिर From और To <b>station code</b>, Journey Date, Train Number, Class और Quota (<b>TATKAL</b> या <b>GENERAL</b>) भरें। हर code के नीचे दिखने वाला station का नाम ज़रूर जाँचें।", note:"चाहें तो <b>Backup classes</b> और <b>Backup trains</b> भी डालें। पहली पसंद उपलब्ध न हो तो TatkalPro अपने आप उन पर चला जाएगा।"},
   {t:"\"2. Passengers\" में यात्री जोड़ें", b:"<b>\"Add Passenger\"</b> दबाएं और पूरा नाम, उम्र, Gender, Berth और खाने की पसंद डालें। आप 6 यात्री तक जोड़ सकते हैं।"},
@@ -51,7 +51,7 @@ bn: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>সকাল 11:00</b>-এ খোলে। Automatic mode <b>10:58</b>-এ login করে এবং <b>11:00:10</b>-এ Search চাপে।",
  timingGen: "<b>General quota</b> যাত্রার 60 দিন আগে <b>সকাল 8:00</b>-এ খোলে (login 7:58, Search 8:00:10)। Automatic mode-এ আগে যেকোনো সময় <b>SCHEDULE</b> চাপুন — শুধু PC চালু রাখুন।",
  steps: [
-  {t:"TatkalPro খুলুন", b:"Desktop-এ <b>TatkalPro</b> আইকনে ডাবল-ক্লিক করুন। প্রথমবার <b>\"Continue Free Trial\"</b> (5টি free run) চাপুন, অথবা License Key দিয়ে <b>\"Activate License\"</b> চাপুন।"},
+  {t:"TatkalPro খুলুন", b:"Desktop-এ <b>TatkalPro</b> আইকনে ডাবল-ক্লিক করুন। প্রথমবার <b>\"Continue Free Trial\"</b> (7-day free trial) চাপুন, অথবা License Key দিয়ে <b>\"Activate License\"</b> চাপুন।"},
   {t:"Chrome নিজেই খুলবে — বন্ধ করবেন না", b:"TatkalPro IRCTC-তে নিজের Chrome window খোলে, ভাষার popup বন্ধ করে এবং আপনার হয়ে login করে। Booking চলাকালীন <b>এই Chrome window বন্ধ করবেন না</b>।", note:"সব screen-এ কাজ করে — ছোট laptop-এও, যেখানে IRCTC LOGIN বোতামটি ☰ menu-তে লুকিয়ে রাখে।"},
   {t:"\"1. Journey\" পূরণ করুন", b:"আপনার IRCTC <b>Username</b> ও <b>Password</b> দিন, তারপর From ও To <b>station code</b>, Journey Date, Train Number, Class এবং Quota (<b>TATKAL</b> বা <b>GENERAL</b>) দিন। প্রতিটি code-এর নিচে দেখানো station-এর নাম মিলিয়ে নিন।", note:"চাইলে <b>Backup classes</b> ও <b>Backup trains</b> দিন। প্রথম পছন্দ না পেলে TatkalPro নিজে থেকেই সেগুলিতে চলে যাবে।"},
   {t:"\"2. Passengers\"-এ যাত্রী যোগ করুন", b:"<b>\"Add Passenger\"</b> চাপুন এবং পুরো নাম, বয়স, Gender, Berth ও খাবারের পছন্দ দিন। সর্বোচ্চ 6 জন যাত্রী যোগ করা যায়।"},
@@ -72,7 +72,7 @@ te: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>ఉదయం 11:00</b>కి తెరుచుకుంటుంది. Automatic mode <b>10:58</b>కి login అయ్యి <b>11:00:10</b>కి Search నొక్కుతుంది.",
  timingGen: "<b>General quota</b> ప్రయాణానికి 60 రోజుల ముందు <b>ఉదయం 8:00</b>కి తెరుచుకుంటుంది (login 7:58, Search 8:00:10). Automatic modeలో ముందుగా ఎప్పుడైనా <b>SCHEDULE</b> నొక్కండి — PC ఆన్‌లో ఉంచండి చాలు.",
  steps: [
-  {t:"TatkalPro తెరవండి", b:"Desktopలో <b>TatkalPro</b> ఐకాన్‌పై డబుల్-క్లిక్ చేయండి. మొదటిసారి <b>\"Continue Free Trial\"</b> (5 free runs) నొక్కండి, లేదా License Key పెట్టి <b>\"Activate License\"</b> నొక్కండి."},
+  {t:"TatkalPro తెరవండి", b:"Desktopలో <b>TatkalPro</b> ఐకాన్‌పై డబుల్-క్లిక్ చేయండి. మొదటిసారి <b>\"Continue Free Trial\"</b> (7-day free trial) నొక్కండి, లేదా License Key పెట్టి <b>\"Activate License\"</b> నొక్కండి."},
   {t:"Chrome దానంతట అదే తెరుచుకుంటుంది — మూసేయకండి", b:"TatkalPro IRCTCలో తన సొంత Chrome window తెరుస్తుంది, భాష popupని మూసేసి మీ కోసం login అవుతుంది. Booking జరుగుతున్నప్పుడు <b>ఈ Chrome windowని మూసేయకండి</b>.", note:"ప్రతి screenపై పనిచేస్తుంది — IRCTC LOGIN బటన్‌ను ☰ menuలో దాచే చిన్న laptopలపై కూడా."},
   {t:"\"1. Journey\" నింపండి", b:"మీ IRCTC <b>Username</b>, <b>Password</b> ఇవ్వండి, తర్వాత From, To <b>station codes</b>, Journey Date, Train Number, Class, Quota (<b>TATKAL</b> లేదా <b>GENERAL</b>) నింపండి. ప్రతి code కింద చూపే station పేరును సరిచూసుకోండి.", note:"కావాలంటే <b>Backup classes</b>, <b>Backup trains</b> ఇవ్వండి. మొదటి ఎంపిక లేకపోతే TatkalPro వాటికి ఆటోమేటిక్‌గా మారుతుంది."},
   {t:"\"2. Passengers\"లో ప్రయాణికులను చేర్చండి", b:"<b>\"Add Passenger\"</b> నొక్కి పూర్తి పేరు, వయస్సు, Gender, Berth, ఆహార ఎంపిక ఇవ్వండి. 6 మంది వరకు చేర్చవచ్చు."},
@@ -93,7 +93,7 @@ mr: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>सकाळी 11:00</b> वाजता उघडते. Automatic mode <b>10:58</b> ला login करतो आणि <b>11:00:10</b> ला Search दाबतो.",
  timingGen: "<b>General quota</b> प्रवासाच्या 60 दिवस आधी <b>सकाळी 8:00</b> वाजता उघडते (login 7:58, Search 8:00:10). Automatic mode मध्ये आधी कधीही <b>SCHEDULE</b> दाबा — फक्त PC चालू ठेवा.",
  steps: [
-  {t:"TatkalPro उघडा", b:"Desktop वरील <b>TatkalPro</b> आयकॉनवर डबल-क्लिक करा. पहिल्यांदा <b>\"Continue Free Trial\"</b> (5 free runs) दाबा, किंवा License Key टाकून <b>\"Activate License\"</b> दाबा."},
+  {t:"TatkalPro उघडा", b:"Desktop वरील <b>TatkalPro</b> आयकॉनवर डबल-क्लिक करा. पहिल्यांदा <b>\"Continue Free Trial\"</b> (7-day free trial) दाबा, किंवा License Key टाकून <b>\"Activate License\"</b> दाबा."},
   {t:"Chrome आपोआप उघडेल — बंद करू नका", b:"TatkalPro IRCTC वर स्वतःची Chrome window उघडतो, भाषेचा popup बंद करतो आणि तुमच्यासाठी login करतो. Booking चालू असताना <b>ही Chrome window बंद करू नका</b>.", note:"प्रत्येक screen वर चालते — छोट्या laptop वरही, जिथे IRCTC LOGIN बटण ☰ menu मध्ये लपवते."},
   {t:"\"1. Journey\" भरा", b:"तुमचा IRCTC <b>Username</b> आणि <b>Password</b> टाका, मग From आणि To <b>station code</b>, Journey Date, Train Number, Class आणि Quota (<b>TATKAL</b> किंवा <b>GENERAL</b>) भरा. प्रत्येक code खाली दिसणारे station चे नाव तपासा.", note:"हवे असल्यास <b>Backup classes</b> आणि <b>Backup trains</b> टाका. पहिली निवड उपलब्ध नसेल तर TatkalPro आपोआप त्यांच्यावर जातो."},
   {t:"\"2. Passengers\" मध्ये प्रवासी जोडा", b:"<b>\"Add Passenger\"</b> दाबा आणि पूर्ण नाव, वय, Gender, Berth आणि जेवणाची निवड टाका. 6 प्रवासी जोडता येतात."},
@@ -114,7 +114,7 @@ ta: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>காலை 11:00</b>-க்கு திறக்கும். Automatic mode <b>10:58</b>-க்கு login செய்து <b>11:00:10</b>-க்கு Search அழுத்தும்.",
  timingGen: "<b>General quota</b> பயணத்திற்கு 60 நாள் முன் <b>காலை 8:00</b>-க்கு திறக்கும் (login 7:58, Search 8:00:10). Automatic mode-இல் முன்பே எப்போது வேண்டுமானாலும் <b>SCHEDULE</b> அழுத்துங்கள் — PC-ஐ ஆன் செய்து வைத்தால் போதும்.",
  steps: [
-  {t:"TatkalPro-ஐ திறக்கவும்", b:"Desktop-இல் <b>TatkalPro</b> ஐகானை டபுள்-கிளிக் செய்யவும். முதல் முறை <b>\"Continue Free Trial\"</b> (5 free runs) அழுத்தவும், அல்லது License Key-ஐ ஒட்டி <b>\"Activate License\"</b> அழுத்தவும்."},
+  {t:"TatkalPro-ஐ திறக்கவும்", b:"Desktop-இல் <b>TatkalPro</b> ஐகானை டபுள்-கிளிக் செய்யவும். முதல் முறை <b>\"Continue Free Trial\"</b> (7-day free trial) அழுத்தவும், அல்லது License Key-ஐ ஒட்டி <b>\"Activate License\"</b> அழுத்தவும்."},
   {t:"Chrome தானாகத் திறக்கும் — மூட வேண்டாம்", b:"TatkalPro IRCTC-இல் தன் சொந்த Chrome window-ஐத் திறந்து, மொழி popup-ஐ மூடி, உங்களுக்காக login செய்கிறது. Booking நடக்கும் போது <b>இந்த Chrome window-ஐ மூட வேண்டாம்</b>.", note:"எல்லா screen-இலும் வேலை செய்யும் — IRCTC LOGIN பட்டனை ☰ menu-இல் மறைக்கும் சிறிய laptop-இலும் கூட."},
   {t:"\"1. Journey\" நிரப்பவும்", b:"உங்கள் IRCTC <b>Username</b>, <b>Password</b> உள்ளிட்டு, From, To <b>station code</b>, Journey Date, Train Number, Class, Quota (<b>TATKAL</b> அல்லது <b>GENERAL</b>) நிரப்பவும். ஒவ்வொரு code-க்கும் கீழே காட்டும் station பெயரைச் சரிபார்க்கவும்.", note:"விருப்பப்பட்டால் <b>Backup classes</b>, <b>Backup trains</b> சேர்க்கவும். முதல் தேர்வு கிடைக்காவிட்டால் TatkalPro தானாக அவற்றுக்கு மாறும்."},
   {t:"\"2. Passengers\"-இல் பயணிகளைச் சேர்க்கவும்", b:"<b>\"Add Passenger\"</b> அழுத்தி முழுப் பெயர், வயது, Gender, Berth, உணவு விருப்பம் உள்ளிடவும். 6 பயணிகள் வரை சேர்க்கலாம்."},
@@ -135,7 +135,7 @@ gu: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>સવારે 11:00</b> વાગ્યે ખુલે છે. Automatic mode <b>10:58</b> એ login કરે છે અને <b>11:00:10</b> એ Search દબાવે છે.",
  timingGen: "<b>General quota</b> મુસાફરીના 60 દિવસ પહેલાં <b>સવારે 8:00</b> વાગ્યે ખુલે છે (login 7:58, Search 8:00:10). Automatic mode માં પહેલાં ગમે ત્યારે <b>SCHEDULE</b> દબાવો — બસ PC ચાલુ રાખો.",
  steps: [
-  {t:"TatkalPro ખોલો", b:"Desktop પર <b>TatkalPro</b> આઇકોન પર ડબલ-ક્લિક કરો. પહેલી વાર <b>\"Continue Free Trial\"</b> (5 free runs) દબાવો, અથવા License Key નાખીને <b>\"Activate License\"</b> દબાવો."},
+  {t:"TatkalPro ખોલો", b:"Desktop પર <b>TatkalPro</b> આઇકોન પર ડબલ-ક્લિક કરો. પહેલી વાર <b>\"Continue Free Trial\"</b> (7-day free trial) દબાવો, અથવા License Key નાખીને <b>\"Activate License\"</b> દબાવો."},
   {t:"Chrome આપમેળે ખુલશે — બંધ ન કરો", b:"TatkalPro IRCTC પર પોતાની Chrome window ખોલે છે, ભાષાનો popup બંધ કરે છે અને તમારા માટે login કરે છે. Booking દરમિયાન <b>આ Chrome window બંધ ન કરો</b>.", note:"દરેક screen પર કામ કરે છે — નાના laptop પર પણ, જ્યાં IRCTC LOGIN બટનને ☰ menu માં છુપાવે છે."},
   {t:"\"1. Journey\" ભરો", b:"તમારું IRCTC <b>Username</b> અને <b>Password</b> નાખો, પછી From અને To <b>station code</b>, Journey Date, Train Number, Class અને Quota (<b>TATKAL</b> અથવા <b>GENERAL</b>) ભરો. દરેક code નીચે દેખાતું station નું નામ તપાસો.", note:"જોઈએ તો <b>Backup classes</b> અને <b>Backup trains</b> નાખો. પહેલી પસંદ ઉપલબ્ધ ન હોય તો TatkalPro આપમેળે તેના પર જશે."},
   {t:"\"2. Passengers\" માં મુસાફરો ઉમેરો", b:"<b>\"Add Passenger\"</b> દબાવો અને પૂરું નામ, ઉંમર, Gender, Berth અને ભોજનની પસંદ નાખો. 6 મુસાફરો સુધી ઉમેરી શકાય."},
@@ -156,7 +156,7 @@ kn: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>ಬೆಳಿಗ್ಗೆ 11:00</b>ಕ್ಕೆ ತೆರೆಯುತ್ತದೆ. Automatic mode <b>10:58</b>ಕ್ಕೆ login ಆಗಿ <b>11:00:10</b>ಕ್ಕೆ Search ಒತ್ತುತ್ತದೆ.",
  timingGen: "<b>General quota</b> ಪ್ರಯಾಣಕ್ಕೆ 60 ದಿನ ಮುಂಚೆ <b>ಬೆಳಿಗ್ಗೆ 8:00</b>ಕ್ಕೆ ತೆರೆಯುತ್ತದೆ (login 7:58, Search 8:00:10). Automatic modeನಲ್ಲಿ ಮೊದಲೇ ಯಾವಾಗ ಬೇಕಾದರೂ <b>SCHEDULE</b> ಒತ್ತಿ — PC ಆನ್ ಇಟ್ಟರೆ ಸಾಕು.",
  steps: [
-  {t:"TatkalPro ತೆರೆಯಿರಿ", b:"Desktop ಮೇಲೆ <b>TatkalPro</b> ಐಕಾನ್ ಮೇಲೆ ಡಬಲ್-ಕ್ಲಿಕ್ ಮಾಡಿ. ಮೊದಲ ಬಾರಿ <b>\"Continue Free Trial\"</b> (5 free runs) ಒತ್ತಿ, ಅಥವಾ License Key ಹಾಕಿ <b>\"Activate License\"</b> ಒತ್ತಿ."},
+  {t:"TatkalPro ತೆರೆಯಿರಿ", b:"Desktop ಮೇಲೆ <b>TatkalPro</b> ಐಕಾನ್ ಮೇಲೆ ಡಬಲ್-ಕ್ಲಿಕ್ ಮಾಡಿ. ಮೊದಲ ಬಾರಿ <b>\"Continue Free Trial\"</b> (7-day free trial) ಒತ್ತಿ, ಅಥವಾ License Key ಹಾಕಿ <b>\"Activate License\"</b> ಒತ್ತಿ."},
   {t:"Chrome ತಾನಾಗಿಯೇ ತೆರೆಯುತ್ತದೆ — ಮುಚ್ಚಬೇಡಿ", b:"TatkalPro IRCTCಯಲ್ಲಿ ತನ್ನದೇ Chrome window ತೆರೆದು, ಭಾಷೆಯ popup ಮುಚ್ಚಿ, ನಿಮ್ಮ ಪರವಾಗಿ login ಆಗುತ್ತದೆ. Booking ನಡೆಯುವಾಗ <b>ಈ Chrome window ಮುಚ್ಚಬೇಡಿ</b>.", note:"ಎಲ್ಲಾ screenಗಳಲ್ಲೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ — IRCTC LOGIN ಬಟನ್ ಅನ್ನು ☰ menuನಲ್ಲಿ ಮರೆಮಾಡುವ ಸಣ್ಣ laptopಗಳಲ್ಲೂ ಕೂಡ."},
   {t:"\"1. Journey\" ಭರ್ತಿ ಮಾಡಿ", b:"ನಿಮ್ಮ IRCTC <b>Username</b> ಮತ್ತು <b>Password</b> ಹಾಕಿ, ನಂತರ From ಮತ್ತು To <b>station code</b>, Journey Date, Train Number, Class ಮತ್ತು Quota (<b>TATKAL</b> ಅಥವಾ <b>GENERAL</b>) ಭರ್ತಿ ಮಾಡಿ. ಪ್ರತಿ code ಕೆಳಗೆ ಕಾಣುವ station ಹೆಸರನ್ನು ಪರಿಶೀಲಿಸಿ.", note:"ಬೇಕಿದ್ದರೆ <b>Backup classes</b> ಮತ್ತು <b>Backup trains</b> ಸೇರಿಸಿ. ಮೊದಲ ಆಯ್ಕೆ ಲಭ್ಯವಿಲ್ಲದಿದ್ದರೆ TatkalPro ತಾನಾಗಿಯೇ ಅವುಗಳಿಗೆ ಬದಲಾಗುತ್ತದೆ."},
   {t:"\"2. Passengers\"ನಲ್ಲಿ ಪ್ರಯಾಣಿಕರನ್ನು ಸೇರಿಸಿ", b:"<b>\"Add Passenger\"</b> ಒತ್ತಿ ಪೂರ್ಣ ಹೆಸರು, ವಯಸ್ಸು, Gender, Berth ಮತ್ತು ಊಟದ ಆಯ್ಕೆ ಹಾಕಿ. 6 ಪ್ರಯಾಣಿಕರವರೆಗೆ ಸೇರಿಸಬಹುದು."},
@@ -177,7 +177,7 @@ ml: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>രാവിലെ 11:00</b>-ന് തുറക്കും. Automatic mode <b>10:58</b>-ന് login ചെയ്ത് <b>11:00:10</b>-ന് Search അമർത്തും.",
  timingGen: "<b>General quota</b> യാത്രയുടെ 60 ദിവസം മുൻപ് <b>രാവിലെ 8:00</b>-ന് തുറക്കും (login 7:58, Search 8:00:10). Automatic mode-ൽ മുൻപ് എപ്പോൾ വേണമെങ്കിലും <b>SCHEDULE</b> അമർത്തുക — PC ഓൺ ആക്കി വെച്ചാൽ മതി.",
  steps: [
-  {t:"TatkalPro തുറക്കുക", b:"Desktop-ലെ <b>TatkalPro</b> ഐക്കണിൽ ഡബിൾ-ക്ലിക്ക് ചെയ്യുക. ആദ്യമായി <b>\"Continue Free Trial\"</b> (5 free runs) അമർത്തുക, അല്ലെങ്കിൽ License Key നൽകി <b>\"Activate License\"</b> അമർത്തുക."},
+  {t:"TatkalPro തുറക്കുക", b:"Desktop-ലെ <b>TatkalPro</b> ഐക്കണിൽ ഡബിൾ-ക്ലിക്ക് ചെയ്യുക. ആദ്യമായി <b>\"Continue Free Trial\"</b> (7-day free trial) അമർത്തുക, അല്ലെങ്കിൽ License Key നൽകി <b>\"Activate License\"</b> അമർത്തുക."},
   {t:"Chrome സ്വയം തുറക്കും — അടയ്ക്കരുത്", b:"TatkalPro IRCTC-ൽ സ്വന്തം Chrome window തുറന്ന്, ഭാഷ popup അടച്ച്, നിങ്ങൾക്കായി login ചെയ്യുന്നു. Booking നടക്കുമ്പോൾ <b>ഈ Chrome window അടയ്ക്കരുത്</b>.", note:"എല്ലാ screen-ലും പ്രവർത്തിക്കും — IRCTC LOGIN ബട്ടൺ ☰ menu-ൽ ഒളിപ്പിക്കുന്ന ചെറിയ laptop-ലും."},
   {t:"\"1. Journey\" പൂരിപ്പിക്കുക", b:"നിങ്ങളുടെ IRCTC <b>Username</b>, <b>Password</b> നൽകുക, തുടർന്ന് From, To <b>station code</b>, Journey Date, Train Number, Class, Quota (<b>TATKAL</b> അല്ലെങ്കിൽ <b>GENERAL</b>) പൂരിപ്പിക്കുക. ഓരോ code-ന്റെയും താഴെ കാണിക്കുന്ന station പേര് പരിശോധിക്കുക.", note:"വേണമെങ്കിൽ <b>Backup classes</b>, <b>Backup trains</b> ചേർക്കുക. ആദ്യ ചോയ്സ് ലഭ്യമല്ലെങ്കിൽ TatkalPro സ്വയം അവയിലേക്ക് മാറും."},
   {t:"\"2. Passengers\"-ൽ യാത്രക്കാരെ ചേർക്കുക", b:"<b>\"Add Passenger\"</b> അമർത്തി മുഴുവൻ പേര്, വയസ്സ്, Gender, Berth, ഭക്ഷണ മുൻഗണന നൽകുക. 6 യാത്രക്കാരെ വരെ ചേർക്കാം."},
@@ -198,7 +198,7 @@ pa: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>ਸਵੇਰੇ 11:00</b> ਵਜੇ ਖੁੱਲ੍ਹਦਾ ਹੈ। Automatic mode <b>10:58</b> ਤੇ login ਕਰਦਾ ਹੈ ਅਤੇ <b>11:00:10</b> ਤੇ Search ਦਬਾਉਂਦਾ ਹੈ।",
  timingGen: "<b>General quota</b> ਯਾਤਰਾ ਤੋਂ 60 ਦਿਨ ਪਹਿਲਾਂ <b>ਸਵੇਰੇ 8:00</b> ਵਜੇ ਖੁੱਲ੍ਹਦਾ ਹੈ (login 7:58, Search 8:00:10)। Automatic mode ਵਿੱਚ ਪਹਿਲਾਂ ਕਦੇ ਵੀ <b>SCHEDULE</b> ਦਬਾ ਦਿਓ — ਬੱਸ PC ਚਾਲੂ ਰੱਖੋ।",
  steps: [
-  {t:"TatkalPro ਖੋਲ੍ਹੋ", b:"Desktop 'ਤੇ <b>TatkalPro</b> ਆਈਕਨ 'ਤੇ ਡਬਲ-ਕਲਿੱਕ ਕਰੋ। ਪਹਿਲੀ ਵਾਰ <b>\"Continue Free Trial\"</b> (5 free runs) ਦਬਾਓ, ਜਾਂ License Key ਪਾ ਕੇ <b>\"Activate License\"</b> ਦਬਾਓ।"},
+  {t:"TatkalPro ਖੋਲ੍ਹੋ", b:"Desktop 'ਤੇ <b>TatkalPro</b> ਆਈਕਨ 'ਤੇ ਡਬਲ-ਕਲਿੱਕ ਕਰੋ। ਪਹਿਲੀ ਵਾਰ <b>\"Continue Free Trial\"</b> (7-day free trial) ਦਬਾਓ, ਜਾਂ License Key ਪਾ ਕੇ <b>\"Activate License\"</b> ਦਬਾਓ।"},
   {t:"Chrome ਆਪਣੇ ਆਪ ਖੁੱਲ੍ਹੇਗਾ — ਬੰਦ ਨਾ ਕਰੋ", b:"TatkalPro IRCTC 'ਤੇ ਆਪਣੀ Chrome window ਖੋਲ੍ਹਦਾ ਹੈ, ਭਾਸ਼ਾ ਵਾਲਾ popup ਬੰਦ ਕਰਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਲਈ login ਕਰਦਾ ਹੈ। Booking ਦੌਰਾਨ <b>ਇਹ Chrome window ਬੰਦ ਨਾ ਕਰੋ</b>।", note:"ਹਰ screen 'ਤੇ ਕੰਮ ਕਰਦਾ ਹੈ — ਛੋਟੇ laptop 'ਤੇ ਵੀ, ਜਿੱਥੇ IRCTC LOGIN ਬਟਨ ਨੂੰ ☰ menu ਵਿੱਚ ਲੁਕਾ ਦਿੰਦਾ ਹੈ।"},
   {t:"\"1. Journey\" ਭਰੋ", b:"ਆਪਣਾ IRCTC <b>Username</b> ਅਤੇ <b>Password</b> ਪਾਓ, ਫਿਰ From ਅਤੇ To <b>station code</b>, Journey Date, Train Number, Class ਅਤੇ Quota (<b>TATKAL</b> ਜਾਂ <b>GENERAL</b>) ਭਰੋ। ਹਰ code ਹੇਠਾਂ ਦਿਸਦਾ station ਦਾ ਨਾਮ ਜਾਂਚੋ।", note:"ਚਾਹੋ ਤਾਂ <b>Backup classes</b> ਅਤੇ <b>Backup trains</b> ਪਾਓ। ਪਹਿਲੀ ਪਸੰਦ ਨਾ ਮਿਲੇ ਤਾਂ TatkalPro ਆਪਣੇ ਆਪ ਉਨ੍ਹਾਂ 'ਤੇ ਚਲਾ ਜਾਂਦਾ ਹੈ।"},
   {t:"\"2. Passengers\" ਵਿੱਚ ਯਾਤਰੀ ਜੋੜੋ", b:"<b>\"Add Passenger\"</b> ਦਬਾਓ ਅਤੇ ਪੂਰਾ ਨਾਮ, ਉਮਰ, Gender, Berth ਅਤੇ ਖਾਣੇ ਦੀ ਪਸੰਦ ਪਾਓ। 6 ਯਾਤਰੀ ਤੱਕ ਜੋੜ ਸਕਦੇ ਹੋ।"},
@@ -219,7 +219,7 @@ ur: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>صبح 11:00</b> بجے کھلتا ہے۔ Automatic mode <b>10:58</b> پر login کرتا ہے اور <b>11:00:10</b> پر Search دباتا ہے۔",
  timingGen: "<b>General quota</b> سفر سے 60 دن پہلے <b>صبح 8:00</b> بجے کھلتا ہے (login 7:58، Search 8:00:10)۔ Automatic mode میں پہلے کبھی بھی <b>SCHEDULE</b> دبا دیں — بس PC چالو رکھیں۔",
  steps: [
-  {t:"TatkalPro کھولیں", b:"Desktop پر <b>TatkalPro</b> آئیکن پر ڈبل کلک کریں۔ پہلی بار <b>\"Continue Free Trial\"</b> (5 free runs) دبائیں، یا اپنی License Key ڈال کر <b>\"Activate License\"</b> دبائیں۔"},
+  {t:"TatkalPro کھولیں", b:"Desktop پر <b>TatkalPro</b> آئیکن پر ڈبل کلک کریں۔ پہلی بار <b>\"Continue Free Trial\"</b> (7-day free trial) دبائیں، یا اپنی License Key ڈال کر <b>\"Activate License\"</b> دبائیں۔"},
   {t:"Chrome خود کھلے گا — اسے بند نہ کریں", b:"TatkalPro IRCTC پر اپنی Chrome window کھولتا ہے، زبان والا popup بند کرتا ہے اور آپ کے لیے login کرتا ہے۔ Booking کے دوران <b>یہ Chrome window بند نہ کریں</b>۔", note:"ہر screen پر کام کرتا ہے — چھوٹے laptop پر بھی، جہاں IRCTC LOGIN بٹن کو ☰ menu میں چھپا دیتا ہے۔"},
   {t:"\"1. Journey\" بھریں", b:"اپنا IRCTC <b>Username</b> اور <b>Password</b> ڈالیں، پھر From اور To <b>station code</b>، Journey Date، Train Number، Class اور Quota (<b>TATKAL</b> یا <b>GENERAL</b>) بھریں۔ ہر code کے نیچے دکھنے والا station کا نام ضرور جانچیں۔", note:"چاہیں تو <b>Backup classes</b> اور <b>Backup trains</b> بھی ڈالیں۔ پہلی پسند دستیاب نہ ہو تو TatkalPro خود ان پر چلا جائے گا۔"},
   {t:"\"2. Passengers\" میں مسافر شامل کریں", b:"<b>\"Add Passenger\"</b> دبائیں اور پورا نام، عمر، Gender، Berth اور کھانے کی پسند ڈالیں۔ آپ 6 مسافر تک شامل کر سکتے ہیں۔"},
@@ -240,7 +240,7 @@ or: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>ସକାଳ 11:00</b> ରେ ଖୋଲେ। Automatic mode <b>10:58</b> ରେ login କରେ ଏବଂ <b>11:00:10</b> ରେ Search ଦବାଏ।",
  timingGen: "<b>General quota</b> ଯାତ୍ରାର 60 ଦିନ ପୂର୍ବରୁ <b>ସକାଳ 8:00</b> ରେ ଖୋଲେ (login 7:58, Search 8:00:10)। Automatic mode ରେ ପୂର୍ବରୁ ଯେକୌଣସି ସମୟରେ <b>SCHEDULE</b> ଦବାନ୍ତୁ — କେବଳ PC ଚାଲୁ ରଖନ୍ତୁ।",
  steps: [
-  {t:"TatkalPro ଖୋଲନ୍ତୁ", b:"Desktop ରେ <b>TatkalPro</b> ଆଇକନ୍ ଉପରେ ଡବଲ୍-କ୍ଲିକ୍ କରନ୍ତୁ। ପ୍ରଥମ ଥର <b>\"Continue Free Trial\"</b> (5 free runs) ଦବାନ୍ତୁ, କିମ୍ବା License Key ଦେଇ <b>\"Activate License\"</b> ଦବାନ୍ତୁ।"},
+  {t:"TatkalPro ଖୋଲନ୍ତୁ", b:"Desktop ରେ <b>TatkalPro</b> ଆଇକନ୍ ଉପରେ ଡବଲ୍-କ୍ଲିକ୍ କରନ୍ତୁ। ପ୍ରଥମ ଥର <b>\"Continue Free Trial\"</b> (7-day free trial) ଦବାନ୍ତୁ, କିମ୍ବା License Key ଦେଇ <b>\"Activate License\"</b> ଦବାନ୍ତୁ।"},
   {t:"Chrome ନିଜେ ଖୋଲିବ — ବନ୍ଦ କରନ୍ତୁ ନାହିଁ", b:"TatkalPro IRCTC ରେ ନିଜର Chrome window ଖୋଲେ, ଭାଷା popup ବନ୍ଦ କରେ ଏବଂ ଆପଣଙ୍କ ପାଇଁ login କରେ। Booking ସମୟରେ <b>ଏହି Chrome window ବନ୍ଦ କରନ୍ତୁ ନାହିଁ</b>।", note:"ସବୁ screen ରେ କାମ କରେ — ଛୋଟ laptop ରେ ମଧ୍ୟ, ଯେଉଁଠି IRCTC LOGIN ବଟନ୍‌କୁ ☰ menu ରେ ଲୁଚାଇ ରଖେ।"},
   {t:"\"1. Journey\" ପୂରଣ କରନ୍ତୁ", b:"ଆପଣଙ୍କ IRCTC <b>Username</b> ଓ <b>Password</b> ଦିଅନ୍ତୁ, ତାପରେ From ଓ To <b>station code</b>, Journey Date, Train Number, Class ଓ Quota (<b>TATKAL</b> କିମ୍ବା <b>GENERAL</b>) ପୂରଣ କରନ୍ତୁ। ପ୍ରତ୍ୟେକ code ତଳେ ଦେଖାଯାଉଥିବା station ନାମ ଯାଞ୍ଚ କରନ୍ତୁ।", note:"ଚାହିଁଲେ <b>Backup classes</b> ଓ <b>Backup trains</b> ଦିଅନ୍ତୁ। ପ୍ରଥମ ପସନ୍ଦ ମିଳିନଥିଲେ TatkalPro ନିଜେ ସେଗୁଡ଼ିକୁ ଯିବ।"},
   {t:"\"2. Passengers\" ରେ ଯାତ୍ରୀ ଯୋଡ଼ନ୍ତୁ", b:"<b>\"Add Passenger\"</b> ଦବାଇ ପୂରା ନାମ, ବୟସ, Gender, Berth ଓ ଖାଦ୍ୟ ପସନ୍ଦ ଦିଅନ୍ତୁ। 6 ଜଣ ଯାତ୍ରୀ ପର୍ଯ୍ୟନ୍ତ ଯୋଡ଼ିହେବ।"},
@@ -261,7 +261,7 @@ as: {
  timingNonAc: "<b>Sleeper Tatkal</b> (SL/2S) <b>পুৱা 11:00</b> বজাত খোলে। Automatic mode এ <b>10:58</b> ত login কৰে আৰু <b>11:00:10</b> ত Search টিপে।",
  timingGen: "<b>General quota</b> যাত্ৰাৰ 60 দিন আগতে <b>পুৱা 8:00</b> বজাত খোলে (login 7:58, Search 8:00:10)। Automatic mode ত আগতে যিকোনো সময়ত <b>SCHEDULE</b> টিপক — কেৱল PC চালু ৰাখক।",
  steps: [
-  {t:"TatkalPro খোলক", b:"Desktop ত <b>TatkalPro</b> চিহ্নত ডাবল-ক্লিক কৰক। প্ৰথমবাৰ <b>\"Continue Free Trial\"</b> (5 free runs) টিপক, নাইবা License Key দি <b>\"Activate License\"</b> টিপক।"},
+  {t:"TatkalPro খোলক", b:"Desktop ত <b>TatkalPro</b> চিহ্নত ডাবল-ক্লিক কৰক। প্ৰথমবাৰ <b>\"Continue Free Trial\"</b> (7-day free trial) টিপক, নাইবা License Key দি <b>\"Activate License\"</b> টিপক।"},
   {t:"Chrome নিজে খোল খাব — বন্ধ নকৰিব", b:"TatkalPro এ IRCTC ত নিজৰ Chrome window খোলে, ভাষাৰ popup বন্ধ কৰে আৰু আপোনাৰ হৈ login কৰে। Booking চলি থকাৰ সময়ত <b>এই Chrome window বন্ধ নকৰিব</b>।", note:"সকলো screen ত কাম কৰে — সৰু laptop তো, য'ত IRCTC এ LOGIN বুটামটো ☰ menu ত লুকুৱাই ৰাখে।"},
   {t:"\"1. Journey\" পূৰণ কৰক", b:"আপোনাৰ IRCTC <b>Username</b> আৰু <b>Password</b> দিয়ক, তাৰ পিছত From আৰু To <b>station code</b>, Journey Date, Train Number, Class আৰু Quota (<b>TATKAL</b> বা <b>GENERAL</b>) পূৰণ কৰক। প্ৰতিটো code ৰ তলত দেখুওৱা station ৰ নাম পৰীক্ষা কৰক।", note:"বিচাৰিলে <b>Backup classes</b> আৰু <b>Backup trains</b> দিয়ক। প্ৰথম পছন্দ নাপালে TatkalPro নিজে সেইবোৰলৈ যাব।"},
   {t:"\"2. Passengers\" ত যাত্ৰী যোগ কৰক", b:"<b>\"Add Passenger\"</b> টিপি সম্পূৰ্ণ নাম, বয়স, Gender, Berth আৰু খাদ্যৰ পছন্দ দিয়ক। 6 জনলৈকে যাত্ৰী যোগ কৰিব পাৰি।"},
