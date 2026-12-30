@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.19",
+  "latest": "1.0.20",
   "min_supported": "1.0.19",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.19/TatkalPro_Setup_v1.0.19.exe",
-  "sha256": "d7036706db281725c15766852857fb39e8ef38499da598f482bc9b3797df6101",
-  "notes": "## TatkalPro v1.0.19\n\n### 🎉 New Year offer — 7-day free trial (unlimited bookings)\n- The free trial is now **7 days of unlimited bookings** (was 5 app launches).\n- It starts with your **first booking** and ends 7 days later.\n- The trial is kept safely on the TatkalPro server, the same way as in the Android app. Reinstalling, deleting files or changing the PC's date does not change it.\n- Internet is needed to start a booking during the trial. Paid licences work exactly as before.\n- The start screen shows how much trial time is left.\n\n### Fixed — \"Pay from IRCTC eWallet balance first\" on the old website\n- When IRCTC didn't show the eWallet on the payment page, the agent could press the **E-WALLET menu** at the top of IRCTC and then wait about 2.5 minutes.\n- Now it only looks in IRCTC's list of payment methods. If eWallet isn't there, it pays at once with your chosen method (PhonePe, UPI, card…).",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.20/TatkalPro_Setup_v1.0.20.exe",
+  "sha256": "523a92dd395dbf2e6bec31c8c2ba4a78d001b256329076bdc62e503a926dc2cd",
+  "notes": "## TatkalPro v1.0.20\n\n### \ud83c\udd95 Multi-ID booking (BETA) \u2014 off by default\nBook with **2 IRCTC IDs at the same time**, each in its own Chrome window, for a better chance of getting the ticket.\n- **Turning it on:** it's on a new **Multi-ID (BETA)** page. It stays off until you switch it on; normal booking from **4. Start Booking** works exactly as before.\n- **Each ID can be set up differently:** its own IRCTC website (Classic or New), its own train, class and quota (or \"Same as Journey\"), and its own Search second.\n- **Check before start:** catches mistakes before anything opens, such as the same IRCTC user twice, a missing password, more than 4 Tatkal passengers, a passenger who already has a ticket, or a wrong train number.\n- **During the run:** two live columns show each ID's steps and log. If one ID fails, the other keeps going.\n- **Payment stays with you.** Each window stops on the payment page and you get a loud **PAY NOW** alert, then you scan the QR or enter the OTP yourself. TatkalPro never presses Pay & Book in Multi-ID.\n- **After booking:** once a PNR appears, TatkalPro offers to close the other ID.",
   "rollback": {
-    "version": "1.0.18",
-    "deploy_sha": "e585c13c643bffb4c6cf051399d38c1d8c1e8fcf"
+    "version": "1.0.19",
+    "deploy_sha": "0a233e496e3ff89ed496ded4de227495c4f9f8a4"
   }
 }
