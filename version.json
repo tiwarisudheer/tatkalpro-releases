@@ -1,10 +1,10 @@
 {
   "latest": "1.0.19",
-  "min_supported": "1.0.0",
+  "min_supported": "1.0.19",
   "blocked": [],
   "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.19/TatkalPro_Setup_v1.0.19.exe",
   "sha256": "d7036706db281725c15766852857fb39e8ef38499da598f482bc9b3797df6101",
-  "notes": "## TatkalPro v1.0.19\n\n### \ud83c\udf89 New Year offer \u2014 7-day free trial (unlimited bookings)\n- The free trial is now **7 days of unlimited bookings** (was 5 app launches).\n- It starts with your **first booking** and ends 7 days later.\n- The trial is kept safely on the TatkalPro server, the same way as in the Android app. Reinstalling, deleting files or changing the PC's date does not change it.\n- Internet is needed to start a booking during the trial. Paid licences work exactly as before.\n- The start screen shows how much trial time is left.\n\n### Fixed \u2014 \"Pay from IRCTC eWallet balance first\" on the old website\n- When IRCTC didn't show the eWallet on the payment page, the agent could press the **E-WALLET menu** at the top of IRCTC and then wait about 2.5 minutes.\n- Now it only looks in IRCTC's list of payment methods. If eWallet isn't there, it pays at once with your chosen method (PhonePe, UPI, card\u2026).",
+  "notes": "## TatkalPro v1.0.19\n\n### 🎉 New Year offer — 7-day free trial (unlimited bookings)\n- The free trial is now **7 days of unlimited bookings** (was 5 app launches).\n- It starts with your **first booking** and ends 7 days later.\n- The trial is kept safely on the TatkalPro server, the same way as in the Android app. Reinstalling, deleting files or changing the PC's date does not change it.\n- Internet is needed to start a booking during the trial. Paid licences work exactly as before.\n- The start screen shows how much trial time is left.\n\n### Fixed — \"Pay from IRCTC eWallet balance first\" on the old website\n- When IRCTC didn't show the eWallet on the payment page, the agent could press the **E-WALLET menu** at the top of IRCTC and then wait about 2.5 minutes.\n- Now it only looks in IRCTC's list of payment methods. If eWallet isn't there, it pays at once with your chosen method (PhonePe, UPI, card…).",
   "rollback": {
     "version": "1.0.18",
     "deploy_sha": "e585c13c643bffb4c6cf051399d38c1d8c1e8fcf"
