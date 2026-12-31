@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TatkalPro v1.0.18 — Automatic IRCTC Tatkal Booking for Windows</title>
-<meta name="description" content="TatkalPro books IRCTC Tatkal and General quota tickets for you: logs in early, searches at the exact opening second, fills passengers and takes you to payment. 7-day free trial, ₹699 lifetime.">
+<meta name="description" content="TatkalPro books IRCTC Tatkal and General quota tickets for you: logs in early, searches at the exact opening second, fills passengers and takes you to payment. 7-day free trial. Plans from ₹499 — 1 year ₹2,499, Windows + Android combo ₹3,999.">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YP9VYR8XKK"></script>
@@ -337,6 +337,12 @@
     .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
     .step { grid-template-columns: 1fr; gap: 14px; }
   }
+  .offer-bar { display:inline-block; margin:18px auto 6px; padding:10px 18px; border-radius:12px; background:rgba(245,208,32,.12);
+    border:1px solid rgba(245,208,32,.45); color:var(--gold); font-size:14px; }
+  .plans-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; max-width:960px; margin:28px auto 0; }
+  .plan-card { background:var(--card, #162035); border:1px solid rgba(255,255,255,.12); border-radius:20px; padding:28px 22px; text-align:center; }
+  .plan-card.best { border:2px solid var(--gold); transform:scale(1.03); }
+  .plan-card .price { font-size:48px; }
 </style>
 </head>
 <body>
@@ -352,7 +358,7 @@
     <a href="#faq">FAQ</a>
     <a href="https://tatkalpro-android.netlify.app/" style="color:var(--gold)">📱 Android app</a>
   </div>
-  <a href="https://tatkalpro-buy.netlify.app/" class="nav-cta">🎟️ Buy — ₹699</a>
+  <a href="https://tatkalpro-buy.netlify.app/" class="nav-cta">🎟️ Plans from ₹499</a>
 </nav>
 
 <!-- HERO -->
@@ -372,7 +378,7 @@
          onclick="gtag('event','file_download',{event_category:'Download',event_label:'hero_latest'});">
         ⬇️ Download free trial
       </a>
-      <a href="https://tatkalpro-buy.netlify.app/" class="btn-secondary">🎟️ Lifetime license — ₹699</a>
+      <a href="#pricing" class="btn-secondary">🎟️ Plans from ₹499</a>
     </div>
     <div class="hero-note">Windows 10 / 11 · 🎉 New Year offer: 7-day free trial, unlimited bookings · No sign-up needed</div>
     <div class="hero-note" style="margin-top:10px">📱 Booking from your phone? <a href="https://tatkalpro-android.netlify.app/" style="color:var(--gold);font-weight:700">Get TatkalPro for Android →</a></div>
@@ -630,7 +636,7 @@
         <div class="step-num gold-num">2</div>
         <div class="step-content">
           <h3>Start the free trial or activate</h3>
-          <p>On first launch, click <strong>Continue Free Trial</strong> — your 7-day free trial (unlimited bookings, internet needed) starts with your first booking. Bought a license? Paste the key from your email and click <strong>Activate License</strong>. <strong>Buy Lifetime License</strong> opens the buy page. Your <strong>Machine ID</strong> is shown at the bottom of this screen.</p>
+          <p>On first launch, click <strong>Continue Free Trial</strong> — your 7-day free trial (unlimited bookings, internet needed) starts with your first booking. Bought a license? Paste the key from your email and click <strong>Activate License</strong>. <strong>Buy a plan</strong> opens the buy page (30 days, 1 year, or the Windows + Android combo). Your <strong>Machine ID</strong> is shown at the bottom of this screen.</p>
           <div class="step-shot narrow" onclick="openModal('screens/license.png','Free trial / activation screen')"><img src="screens/license.png" alt="TatkalPro license and free trial screen" loading="lazy"></div>
         </div>
       </div>
@@ -764,7 +770,7 @@
       <div class="gallery-item" onclick="openModal('screens/license.png','Free trial and activation')">
         <img class="gallery-item-img" src="screens/license.png" alt="License screen" loading="lazy">
         <div class="gallery-item-info"><div class="gallery-item-title">Free trial and activation</div>
-          <div class="gallery-item-desc">7-day free trial, then activate your lifetime key in one click.</div></div>
+          <div class="gallery-item-desc">7-day free trial, then activate your plan key in one click.</div></div>
       </div>
     </div>
   </div>
@@ -784,28 +790,44 @@
   <div class="container" style="text-align:center">
     <div class="fade-in">
       <div class="section-label">Pricing</div>
-      <div class="section-title">One price. Lifetime access.</div>
-      <div class="section-sub" style="margin:0 auto">No subscription and no hidden fees. Try it free for 7 days first. One license per PC.</div>
+      <div class="section-title">Simple plans. Unlimited bookings.</div>
+      <div class="section-sub" style="margin:0 auto">Start with the 7-day free trial. Every plan includes every feature, all updates and support.</div>
+      <div class="offer-bar">🎉 New Year offer: code <b>NEWYEAR20</b> = 20% off the 1-year and combo plans (till 15 Jan) · no code? <b>WELCOME10</b> = 10% off</div>
     </div>
-    <div class="pricing-card fade-in">
-      <div class="pricing-badge">🎟️ Lifetime License</div>
-      <div class="price">₹699</div>
-      <div class="price-sub">One-time payment · No renewal · 1 PC</div>
+    <div class="plans-grid fade-in">
+      <div class="plan-card">
+        <div class="pricing-badge">30-day pass</div>
+        <div class="price">₹499</div>
+        <div class="price-sub">One trip or one month · 1 PC</div>
+        <a href="https://tatkalpro-buy.netlify.app/?plan=month" class="btn-secondary" style="justify-content:center;width:100%">Buy 30 days →</a>
+      </div>
+      <div class="plan-card best">
+        <div class="pricing-badge">⭐ 1 year — best value</div>
+        <div class="price">₹2,499</div>
+        <div class="price-sub">₹1,999 with NEWYEAR20 · 1 PC · Multi-ID included</div>
+        <a href="https://tatkalpro-buy.netlify.app/?plan=year&coupon=NEWYEAR20" class="btn-primary" style="justify-content:center;width:100%">Buy 1 year →</a>
+      </div>
+      <div class="plan-card">
+        <div class="pricing-badge">Combo · Windows + Android</div>
+        <div class="price">₹3,999</div>
+        <div class="price-sub">1 year, both apps · save ₹999</div>
+        <a href="https://tatkalpro-buy.netlify.app/?plan=combo_year&coupon=NEWYEAR20" class="btn-secondary" style="justify-content:center;width:100%">Buy combo →</a>
+      </div>
+    </div>
+    <div class="pricing-card fade-in" style="margin-top:28px">
       <div class="pricing-features">
         <div class="pricing-feature"><span class="check">✓</span> Automatic &amp; Manual booking: Tatkal AC, Sleeper and General quota</div>
+        <div class="pricing-feature"><span class="check">✓</span> Multi-ID (beta): two IRCTC IDs book side by side</div>
         <div class="pricing-feature"><span class="check">✓</span> Backup trains &amp; classes, with popups instead of failures</div>
-        <div class="pricing-feature"><span class="check">✓</span> Station and route check before every booking</div>
         <div class="pricing-feature"><span class="check">✓</span> Automatic re-login if IRCTC logs you out</div>
         <div class="pricing-feature"><span class="check">✓</span> AI train check &amp; Train Scout</div>
         <div class="pricing-feature"><span class="check">✓</span> Unlimited bookings, up to 6 passengers each</div>
-        <div class="pricing-feature"><span class="check">✓</span> All future updates included</div>
-        <div class="pricing-feature"><span class="check">✓</span> WhatsApp &amp; email support</div>
+        <div class="pricing-feature"><span class="check">✓</span> All updates and WhatsApp &amp; email support during your plan</div>
+        <div class="pricing-feature"><span class="check">✓</span> Renew with the same key — unused days are kept</div>
       </div>
-      <a href="https://tatkalpro-buy.netlify.app/" class="btn-primary" style="justify-content:center; font-size:18px; padding:20px 40px; width:100%;">
-        Buy Now — ₹699 →
-      </a>
-      <p style="color:var(--muted); font-size:13px; margin-top:16px;">
-        Pay by UPI (GPay / PhonePe / Paytm) · License key emailed once your payment is verified
+      <p style="color:var(--muted); font-size:13px; margin-top:4px;">
+        Pay by UPI (GPay / PhonePe / Paytm) · Licence key emailed once your payment is verified ·
+        Already have a lifetime key? It keeps working — and code <b>LOYAL25</b> gives you 25% off the Android app or the combo.
       </p>
     </div>
   </div>
