@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.21",
+  "latest": "1.0.22",
   "min_supported": "1.0.19",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.21/TatkalPro_Setup_v1.0.21.exe",
-  "sha256": "e992f0f99b0fc368900e6f0cc86b7fc156cb49c7d29934bc06b69bf14aa41df3",
-  "notes": "## TatkalPro v1.0.21\n\n### Multi-ID booking (BETA) \u2014 fixes from the first live test\n- **Payment works like a normal booking.** Each ID now has its own **Payment** choice (Razorpay UPI QR, PhonePe, Paytm, eWallet, card, net banking, or \"Same as 3. Payment page\"). On the payment page TatkalPro alerts you, selects that method and follows the same route as normal booking on the Classic and New websites. You finish the QR / OTP. (Before, both windows waited on the payment page and selected nothing.)\n- **Journey date on the Multi-ID page,** with **Tomorrow** and **Same as Journey** buttons.\n- **Check before start** now shows its result in a popup, so it can't be missed.\n- **Premium Tatkal** quota is passed correctly to the agent.\n\nNormal booking from 4. Start Booking is unchanged.",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.22/TatkalPro_Setup_v1.0.22.exe",
+  "sha256": "a0ce6d1a95f6da6f19bab9063370c11c5503c7d49b9b7153ffe5a7db30b9d625",
+  "notes": "## TatkalPro v1.0.22\n\n### Multi-ID booking (BETA) \u2014 fixes from today's test\n- **Payment reaches PhonePe / Paytm / QR like a normal booking.**\n  - **Full-size windows:** both Multi-ID Chrome windows now open maximized. At half-screen width IRCTC switched to its mobile layout and hid the PhonePe / Paytm options, so the payment went to IRCTC iPay instead.\n- **The PAY NOW alert comes when the QR / Pay Now page is ready** (PhonePe, Paytm, Razorpay QR, iPay, bank page or the eWallet password step), not when the payment list opens.\n- **Calendar for the journey date:** a \ud83d\udcc5 button next to the date.\n- **Gentler on IRCTC:**\n  - **ID 2 starts 10 seconds after ID 1.**\n  - **Waits when IRCTC refuses the connection:** if IRCTC shows \"Unable to Process Request\" during the new-website login, the agent says so and waits 60 seconds instead of retrying fast.\n\nNormal booking from 4. Start Booking is unchanged.",
   "rollback": {
-    "version": "1.0.20",
-    "deploy_sha": "2e64749d3a2e22266e40b6e74ca66f277b583a37"
+    "version": "1.0.21",
+    "deploy_sha": "aa4a4a7bb4c96a6dbfa22d6a654ba75eb3daf865"
   }
 }
