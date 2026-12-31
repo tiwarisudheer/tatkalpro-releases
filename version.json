@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.20",
+  "latest": "1.0.21",
   "min_supported": "1.0.19",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.20/TatkalPro_Setup_v1.0.20.exe",
-  "sha256": "523a92dd395dbf2e6bec31c8c2ba4a78d001b256329076bdc62e503a926dc2cd",
-  "notes": "## TatkalPro v1.0.20\n\n### \ud83c\udd95 Multi-ID booking (BETA) \u2014 off by default\nBook with **2 IRCTC IDs at the same time**, each in its own Chrome window, for a better chance of getting the ticket.\n- **Turning it on:** it's on a new **Multi-ID (BETA)** page. It stays off until you switch it on; normal booking from **4. Start Booking** works exactly as before.\n- **Each ID can be set up differently:** its own IRCTC website (Classic or New), its own train, class and quota (or \"Same as Journey\"), and its own Search second.\n- **Check before start:** catches mistakes before anything opens, such as the same IRCTC user twice, a missing password, more than 4 Tatkal passengers, a passenger who already has a ticket, or a wrong train number.\n- **During the run:** two live columns show each ID's steps and log. If one ID fails, the other keeps going.\n- **Payment stays with you.** Each window stops on the payment page and you get a loud **PAY NOW** alert, then you scan the QR or enter the OTP yourself. TatkalPro never presses Pay & Book in Multi-ID.\n- **After booking:** once a PNR appears, TatkalPro offers to close the other ID.",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.21/TatkalPro_Setup_v1.0.21.exe",
+  "sha256": "e992f0f99b0fc368900e6f0cc86b7fc156cb49c7d29934bc06b69bf14aa41df3",
+  "notes": "## TatkalPro v1.0.21\n\n### Multi-ID booking (BETA) \u2014 fixes from the first live test\n- **Payment works like a normal booking.** Each ID now has its own **Payment** choice (Razorpay UPI QR, PhonePe, Paytm, eWallet, card, net banking, or \"Same as 3. Payment page\"). On the payment page TatkalPro alerts you, selects that method and follows the same route as normal booking on the Classic and New websites. You finish the QR / OTP. (Before, both windows waited on the payment page and selected nothing.)\n- **Journey date on the Multi-ID page,** with **Tomorrow** and **Same as Journey** buttons.\n- **Check before start** now shows its result in a popup, so it can't be missed.\n- **Premium Tatkal** quota is passed correctly to the agent.\n\nNormal booking from 4. Start Booking is unchanged.",
   "rollback": {
-    "version": "1.0.19",
-    "deploy_sha": "0a233e496e3ff89ed496ded4de227495c4f9f8a4"
+    "version": "1.0.20",
+    "deploy_sha": "2e64749d3a2e22266e40b6e74ca66f277b583a37"
   }
 }
