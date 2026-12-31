@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.23",
-  "min_supported": "1.0.19",
+  "latest": "1.0.24",
+  "min_supported": "1.0.24",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.23/TatkalPro_Setup_v1.0.23.exe",
-  "sha256": "214bcc9473231a5dc754a3943a3d375728b0b08dc421d4a2e2b88eb8d79d4bf2",
-  "notes": "## TatkalPro v1.0.23\n\n### Multi-ID booking (BETA): payment on the old website reaches PhonePe / Paytm / QR\n- **The cause:** the Multi-ID Chrome windows could still be half-screen width (left open from an earlier run, or placed side by side). At that width IRCTC's old website switches to its mobile layout and hides the PhonePe / Paytm / Razorpay options, so the payment fell through to IRCTC iPay.\n- **The fix:** before payment, TatkalPro now makes that window full size itself and checks that IRCTC shows its normal desktop page. Then it runs the same payment route your normal booking uses, on both websites. On small screens it renders the page at desktop width.\n\nNormal booking from 4. Start Booking is unchanged.",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.24/TatkalPro_Setup_v1.0.24.exe",
+  "sha256": "f04240c6733cc4e9d5ffff363cff70d793355934dae817883ea5c50dd53e2bda",
+  "notes": "## TatkalPro v1.0.24\n\n### New plans (lifetime keys keep working exactly as before)\n- **30-day pass \u20b9499 \u00b7 1 year \u20b92,499 \u00b7 Windows + Android combo \u20b93,999.**\n- **Coupons on the buy page.** The price you pay is shown before the UPI QR.\n- **Renew with the same key.** Unused days are kept; the app reminds you 7 days before your plan ends.\n- **The licence screen shows \"valid till \u2026\"**, and when a plan ends, a Renew button plus \"I have renewed \u2014 check now\".\n\nBookings, Multi-ID and everything else are unchanged.",
   "rollback": {
-    "version": "1.0.22",
-    "deploy_sha": "7a903c66217dae1b070956c0c1bed432cc8567d1"
+    "version": "1.0.23",
+    "deploy_sha": "c5cf17b4ff0b84bf7e9229b6e3d74f820ec36bc7"
   }
 }
