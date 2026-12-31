@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.24",
+  "latest": "1.0.25",
   "min_supported": "1.0.24",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.24/TatkalPro_Setup_v1.0.24.exe",
-  "sha256": "f04240c6733cc4e9d5ffff363cff70d793355934dae817883ea5c50dd53e2bda",
-  "notes": "## TatkalPro v1.0.24\n\n### New plans (lifetime keys keep working exactly as before)\n- **30-day pass \u20b9499 \u00b7 1 year \u20b92,499 \u00b7 Windows + Android combo \u20b93,999.**\n- **Coupons on the buy page.** The price you pay is shown before the UPI QR.\n- **Renew with the same key.** Unused days are kept; the app reminds you 7 days before your plan ends.\n- **The licence screen shows \"valid till \u2026\"**, and when a plan ends, a Renew button plus \"I have renewed \u2014 check now\".\n\nBookings, Multi-ID and everything else are unchanged.",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.25/TatkalPro_Setup_v1.0.25.exe",
+  "sha256": "dddcd28b6a1e213240d1f9cfe1dc54c9f561d7d25a08d053d5fe5bc528c296c5",
+  "notes": "## TatkalPro v1.0.25\n\n### \u2728 Multi-ID booking (BETA): two fully independent IDs\n- Each ID now has its own **From / To stations, journey date (with \ud83d\udcc5 calendar), train, class, quota, payment, website, Search second and Automatic / Manual**. For example: ID 1 KYN \u2192 LAR on 1 Jan, Tatkal, PhonePe; ID 2 KYN \u2192 GWL on 21 Jan, General.\n- Each ID has its own **\u25b6 START ID** button. **START BOTH** is still there.\n- **Clear log** button on the ID 1 and ID 2 logs.\n- Multi-ID is now highlighted in the menu, with a short note on 4. Start Booking.\n\n### New pages\n- **\ud83d\ude86 PNR & Live Status.** Check any PNR, and see a train's live running status with every stop, its delay and where the train is now. Works like the Android app.\n- **\ud83d\ude4d My Account.** Your licence details (or your free-trial time left), Machine ID, app version, Check for updates, and support contacts.\n\n### Fixes\n- **Train Scout works again.** It now opens TatkalPro's Chrome by itself, and shows any problem in its log instead of stopping silently.\n- The sidebar **Check Train & Date** button has been removed.\n\nNormal booking from 4. Start Booking is unchanged.",
   "rollback": {
-    "version": "1.0.23",
-    "deploy_sha": "c5cf17b4ff0b84bf7e9229b6e3d74f820ec36bc7"
+    "version": "1.0.24",
+    "deploy_sha": "ec12237b7f854f813583cc24f1e7744ef1084f65"
   }
 }
