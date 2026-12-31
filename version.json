@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.22",
+  "latest": "1.0.23",
   "min_supported": "1.0.19",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.22/TatkalPro_Setup_v1.0.22.exe",
-  "sha256": "a0ce6d1a95f6da6f19bab9063370c11c5503c7d49b9b7153ffe5a7db30b9d625",
-  "notes": "## TatkalPro v1.0.22\n\n### Multi-ID booking (BETA) \u2014 fixes from today's test\n- **Payment reaches PhonePe / Paytm / QR like a normal booking.**\n  - **Full-size windows:** both Multi-ID Chrome windows now open maximized. At half-screen width IRCTC switched to its mobile layout and hid the PhonePe / Paytm options, so the payment went to IRCTC iPay instead.\n- **The PAY NOW alert comes when the QR / Pay Now page is ready** (PhonePe, Paytm, Razorpay QR, iPay, bank page or the eWallet password step), not when the payment list opens.\n- **Calendar for the journey date:** a \ud83d\udcc5 button next to the date.\n- **Gentler on IRCTC:**\n  - **ID 2 starts 10 seconds after ID 1.**\n  - **Waits when IRCTC refuses the connection:** if IRCTC shows \"Unable to Process Request\" during the new-website login, the agent says so and waits 60 seconds instead of retrying fast.\n\nNormal booking from 4. Start Booking is unchanged.",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.23/TatkalPro_Setup_v1.0.23.exe",
+  "sha256": "214bcc9473231a5dc754a3943a3d375728b0b08dc421d4a2e2b88eb8d79d4bf2",
+  "notes": "## TatkalPro v1.0.23\n\n### Multi-ID booking (BETA): payment on the old website reaches PhonePe / Paytm / QR\n- **The cause:** the Multi-ID Chrome windows could still be half-screen width (left open from an earlier run, or placed side by side). At that width IRCTC's old website switches to its mobile layout and hides the PhonePe / Paytm / Razorpay options, so the payment fell through to IRCTC iPay.\n- **The fix:** before payment, TatkalPro now makes that window full size itself and checks that IRCTC shows its normal desktop page. Then it runs the same payment route your normal booking uses, on both websites. On small screens it renders the page at desktop width.\n\nNormal booking from 4. Start Booking is unchanged.",
   "rollback": {
-    "version": "1.0.21",
-    "deploy_sha": "aa4a4a7bb4c96a6dbfa22d6a654ba75eb3daf865"
+    "version": "1.0.22",
+    "deploy_sha": "7a903c66217dae1b070956c0c1bed432cc8567d1"
   }
 }
