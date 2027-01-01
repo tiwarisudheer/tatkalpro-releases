@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.27",
+  "latest": "1.0.26",
   "min_supported": "1.0.24",
   "blocked": [],
-  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.27/TatkalPro_Setup_v1.0.27.exe",
-  "sha256": "555580682e491fdbfb9286cba4370b5939aeca4d885f99adec51de9b78949269",
-  "notes": "## TatkalPro v1.0.27\n\n### Fixes\n- **Live train status works.** In v1.0.26 it said \"Could not reach NTES (empty reply)\". TatkalPro now sends its request to Indian Railways in exactly the same form as the Android app, so NTES answers. Checked with real replies for train 22222: it shows the current run, the delay, the last station passed and every stop.\n- **Train Scout is much faster.** Results now come in as each train is checked, instead of all at once at the end.\n  - The list of trains appears straight away in the Report, with \"checking\u2026\" in each class.\n  - Each class fills in the moment it is read: seats and fare, coloured green, orange or red.\n  - The best train so far is shown at the top while the scan runs, and the full ranked report appears when it finishes.\n  - On the same page of trains, a scan that took about 31 seconds now takes about 4.\n  - Cancel keeps the trains already checked.\n  - Cancelled trains now show as CANCELLED, and \"current booking\" seats show as a seat count.\n\nBooking, login, payment and everything else work exactly as in v1.0.26.",
+  "installer_url": "https://github.com/tiwarisudheer/tatkalpro-releases/releases/download/v1.0.26/TatkalPro_Setup_v1.0.26.exe",
+  "sha256": "bab7b062bffe81d0e958ecd1739378f2d53ac5036065e31e124f5a25bd642a05",
+  "notes": "## TatkalPro v1.0.26\n\n### A new look\n- The whole app has a new navy and gold design, with a clear menu: **Book a ticket** (Journey \u2192 Passengers \u2192 Payment \u2192 Start booking, each ticked \u2713 when done), **Tools** and **Account**.\n- Every step has Back and Next buttons.\n- Journey has simple buttons for quota, class and website.\n- Payment shows each way to pay as a card.\n- Start booking shows your trip, the Tatkal countdown, a ready check and the live log side by side.\n\n### New\n- **Passenger limits.** IRCTC allows 4 passengers per ticket for Tatkal and Premium Tatkal, and 6 for General and Ladies (same on the classic and new website). TatkalPro now shows \"3 / 4\" and stops you adding more. If you have too many, it marks the extra ones in red and won't start until you remove them.\n- **Book only if confirm berths are allotted.** Tick this on the Passengers page and the agent ticks IRCTC's box during booking.\n- **Pick passengers from your IRCTC master list.** Tick this and the agent types the name like a person and chooses your saved passenger (faster). If a name isn't in your master list, it fills the details as before.\n- **Booking time counts from Book Now.** The clock starts the moment Book Now is tapped (when IRCTC enables it), not at login. Booking history shows \"Booked in X s\" and your fastest booking.\n\n### Fixes\n- **Train Scout works again.** It always uses IRCTC's classic website, even if your Journey uses the new one, and it opens IRCTC by itself.\n- **Live train status.** It first asks Indian Railways which dates the train really ran and opens the current run, like the Android app. Tap another run date to see it.\n- **PNR status.** Check as many PNRs as you like. Each result stays on screen (newest on top), with \u2715 to remove one and **Clear all**.\n\nBoth new options are off until you tick them. Booking and payment work as before.",
   "rollback": {
-    "version": "1.0.26",
-    "deploy_sha": "9d5bc73411780d99dcdbc03dacb92ee7006ae68e"
+    "version": "1.0.25",
+    "deploy_sha": "46351e899c3754e6099893ed173f4b7a421cb773"
   }
 }
